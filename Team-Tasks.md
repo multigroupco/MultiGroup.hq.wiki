@@ -10,6 +10,9 @@
 - [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
 
 **👤 Levent** <br>
+- [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
+- [ ] Mobile Developer Summit için Android alanında 5 konuşmacı önerisi belirlenecek.
+
 **👤 Talha[Perfectionist]** <br>
 **👤 Behiye[Perfectionist]** <br>
 **👤 Aysun** <br>
