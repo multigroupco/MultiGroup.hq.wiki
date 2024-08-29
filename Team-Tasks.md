@@ -4,6 +4,7 @@
 
 **👤 Enes** <br>
 **👤 Taha[Perfection]** <br>
+- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
 **👤 Levent** <br>
 **👤 Talha[Perfection]** <br>
 **👤 Behiye[Perfection]** <br>
