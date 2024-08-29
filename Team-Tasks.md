@@ -7,7 +7,8 @@
 
 **👤 Enes** <br>
 **👤 Taha[Perfectionist]** <br>
-- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
+- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak.
+- [ ] DMG Vocabulary Sayfası için 10 kavram seçilip açıklamaları ile birlikte bir liste oluşturulacak.
 
 **👤 Levent** <br>
 - [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
