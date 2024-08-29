@@ -1,6 +1,8 @@
 # DMG Team Tasks
 
-## 28 Aug - 4 July
+<details>
+<summary>28 Aug - 4 July</summary>
+
 
 **👤 Enes** <br>
 **👤 Taha[Perfectionist]** <br>
@@ -11,8 +13,12 @@
 **👤 Behiye[Perfectionist]** <br>
 **👤 Aysun** <br>
 **👤 Gizem** <br>
+- [ ] Etkinlik serisini tanıtmak adına konuşmacılar ile paylaşılabilecek açıklayıcı bir davet metni hazırlanması <br>
+- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
+
 **👤 Kadir** <br>
 **👤 Zehra** <br>
 
 - [ ] Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
 
+</details>
