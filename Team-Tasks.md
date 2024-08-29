@@ -13,7 +13,7 @@
 **👤 Levent** <br>
 - [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
 - [ ] Mobile Developer Summit için Android alanında 5 konuşmacı önerisi belirlenecek.
-- [ ] Discord katılımcıları için en az 2 kaynak paylaşım yapılacak
+- [ ] Discord katılımcıları için en az 4 kaynak paylaşım yapılacak
 
 **👤 Talha[Perfectionist]** <br>
 **👤 Behiye[Perfectionist]** <br>
