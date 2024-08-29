@@ -3,7 +3,7 @@
 <details>
 <summary>28 Aug - 4 July</summary>
 
-# detay
+# 28 Aug - 4 July Weekly Tasks
 
 **👤 Enes** <br>
 **👤 Taha[Perfectionist]** <br>
