@@ -3,6 +3,7 @@
 <details>
 <summary>28 Aug - 4 July</summary>
 
+# detay
 
 **👤 Enes** <br>
 **👤 Taha[Perfectionist]** <br>
