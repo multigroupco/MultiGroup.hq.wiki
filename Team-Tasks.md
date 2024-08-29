@@ -2,5 +2,5 @@
 
 ## 28 Aug - 4 July
 
-### Serkan Alc
+**Serkan Alc**
 
