@@ -2,5 +2,13 @@
 
 ## 28 Aug - 4 July
 
-**Serkan Alc**
+**Enes**
+**Taha[Perfection]**
+**Levent**
+**Talha[Perfection]**
+**Behiye[Perfection]**
+**Aysun**
+**Gizem**
+**Kadir
+**Zehra**
 
