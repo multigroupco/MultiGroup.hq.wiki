@@ -6,6 +6,11 @@
 # 28 Aug - 4 July Weekly Tasks
 
 **👤 Enes** <br>
+- [ ] Data kanalı için 5 adet kaynak paylaşımı yapılacak
+- [ ] DMG Data Awesome reposu için bir mimari planı oluşturulacak
+- [ ] Ai Conf için 5 adet konuşmacı ile iletişim
+
+
 **👤 Taha[Perfectionist]** <br>
 - [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak.
 - [ ] DMG Vocabulary Sayfası için 10 kavram seçilip açıklamaları ile birlikte bir liste oluşturulacak.
