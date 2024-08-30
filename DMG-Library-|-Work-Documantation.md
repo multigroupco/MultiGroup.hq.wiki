@@ -1,4 +1,4 @@
-# DMG Library
+# DMG Team Library
 
 ## ⚙️ Platform Structer Documantation
 
