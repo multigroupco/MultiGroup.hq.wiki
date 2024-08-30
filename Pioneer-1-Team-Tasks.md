@@ -9,6 +9,7 @@
 - [ ] Data kanalı için 5 adet kaynak paylaşımı yapılacak
 - [ ] DMG Data Awesome reposu için bir mimari planı oluşturulacak
 - [ ] Ai Conf için 5 adet konuşmacı ile iletişim
+- [ ] Pr Guidline taslağı oluşturulacak
 
 
 **👤 Taha[Perfectionist]** <br>
