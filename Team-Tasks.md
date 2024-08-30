@@ -9,6 +9,12 @@
 **👤 Taha[Perfectionist]** <br>
 - [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak.
 - [ ] DMG Vocabulary Sayfası için 10 kavram seçilip açıklamaları ile birlikte bir liste oluşturulacak.
+- [ ] Tuist dökümanı cumaya kadar tamamlanacak. **Not: özellikle vurgulanacak keypointler belirlenecek**
+- [ ] Google project management part 1 tamamlanacak
+- [ ] Ekip içi bir ekibe yararlı konu başkığı döküman halinde yazılacak.
+- [ ] Sticker konusunda son aşama sürecine geçilecek
+- [ ] Agile Nedir araştırılacak?
+
 
 **👤 Levent** <br>
 - [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
@@ -22,6 +28,7 @@
 - [ ] Platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek. 
 - [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
 - [ ] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
+- [ ] Agile Nedir araştırılacak?
 
 
 
@@ -32,7 +39,7 @@
 - [ ] Konuşmacılara sorulacak sorular güncellenecek
 - [ ] Seçilen bir DMG süreci şemalaştırılacak. 
 - [ ] Bir Pioneer'ın süreci ile ilgili bir sunum.
-
+- [ ] Agile Nedir araştırılacak?
 
 **👤 Aysun** <br>
 
