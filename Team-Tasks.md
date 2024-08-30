@@ -18,6 +18,11 @@
 **👤 Talha[Perfectionist]** <br>
 **👤 Behiye[Perfectionist]** <br>
 **👤 Aysun** <br>
+
+- [ ] Etkinlik başlangıç tarihi belirlenmesi adına ilk 5 konuşmacı ile iletişime geçilecek.
+- [ ] Event platformu belirlenecek.⭐
+- [ ] Event için oluşturulabilecek kaynak veya kaynakçalar hakkında 5 fikir.
+ 
 **👤 Gizem** <br>
 - [ ] Etkinlik serisini tanıtmak adına konuşmacılar ile paylaşılabilecek açıklayıcı bir davet metni hazırlanması <br>
 - [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
