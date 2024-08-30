@@ -1,4 +1,4 @@
-# DMG Team Tasks
+# DMG Pioneer 1 Team Tasks
 
 <details>
 <summary>28 Aug - 4 July</summary>
