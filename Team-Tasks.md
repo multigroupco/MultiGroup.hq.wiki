@@ -16,7 +16,24 @@
 - [ ] Discord katılımcıları için en az 4 kaynak paylaşım yapılacak
 
 **👤 Talha[Perfectionist]** <br>
+- [ ] Oz dökümanını düzenleyip dökümanı kütüphaneye eklenebilecek şekilde düzenlenmesi.
+- [ ] Anket sonuçlarına göre anket paylaşım sayısı belirlenecek. Co-op w/ Behiye
+- [ ] "Bento vs herhangi seçilen bir platform" konusu değerlendirilecek ve çıktı alınacak.
+- [ ] Platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek. 
+- [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
+- [ ] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
+
+
+
 **👤 Behiye[Perfectionist]** <br>
+
+- [ ] Anket sonuçlarına göre anket paylaşım sayısı belirlenecek. Co-op w/ Talha
+- [ ] Dökümanlarını google docs formatında düzenleyip paylaşacak.
+- [ ] Konuşmacılara sorulacak sorular güncellenecek
+- [ ] Seçilen bir DMG süreci şemalaştırılacak. 
+- [ ] Bir Pioneer'ın süreci ile ilgili bir sunum.
+
+
 **👤 Aysun** <br>
 
 - [ ] Etkinlik başlangıç tarihi belirlenmesi adına ilk 5 konuşmacı ile iletişime geçilecek.
