@@ -10,6 +10,7 @@
 - [ ] DMG Data Awesome reposu için bir mimari planı oluşturulacak
 - [ ] Ai Conf için 5 adet konuşmacı ile iletişim
 - [ ] Pr Guidline taslağı oluşturulacak
+- [ ] Konuşmacı bilgileri istenecek (Kullanılmasını istedikleri görsel, title, konuşma yapıalcak konu)
 
 
 **👤 Taha[Perfectionist]** <br>
