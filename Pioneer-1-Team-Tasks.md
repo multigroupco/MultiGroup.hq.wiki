@@ -36,6 +36,7 @@
 - [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
 - [ ] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
 - [ ] Agile Nedir araştırılacak?📖
+- [ ] Ai Conference genel post paylaşım planı düzenlenecek
 
 
 
