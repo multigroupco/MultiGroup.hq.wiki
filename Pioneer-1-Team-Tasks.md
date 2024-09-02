@@ -38,6 +38,7 @@
 - [ ] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
 - [ ] Agile Nedir araştırılacak?📖
 - [ ] Ai Conference genel post paylaşım planı düzenlenecek
+- [ ] Sosyal Medya post kontrolü ve mitrik listesi çıkarılacak.
 
 
 
