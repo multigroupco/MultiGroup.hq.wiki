@@ -2,11 +2,12 @@
 
 ## ⚙️ Platform Structer Documantation
 
-📌 [Discord Moderation Documantation](https://docs.google.com/document/d/1x0zbZdkNtby_YTTVT9Cw4T_RYq1UkEUhrIA8FT_-ah0/edit?usp=sharing) | **Serkan Alc - Partner Manager**
+📌 [Discord Moderation Documantation](https://docs.google.com/document/d/1x0zbZdkNtby_YTTVT9Cw4T_RYq1UkEUhrIA8FT_-ah0/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_**
 
 ## 🌟 Content Documantation
 
-📌 [Android Contextra Documantation](https://docs.google.com/document/d/1eTQ73oI-k9T7q9nKgSjlyBbwz3CsBGVb/edit?usp=sharing&ouid=105732732235434501090&rtpof=true&sd=true) | **Levent Sürer - Pioneer 1 Member**
+📌 [Android Contextra Documantation](https://docs.google.com/document/d/1eTQ73oI-k9T7q9nKgSjlyBbwz3CsBGVb/edit?usp=sharing&ouid=105732732235434501090&rtpof=true&sd=true) | -**_Levent Sürer - Pioneer 1 Member_** <br>
+📌 [Diversity Event Documantation](https://docs.google.com/document/d/1TIn3iXtWOczsRDc6fb0lhTDoPsW_afHMkRJ_whzScmA/edit?usp=sharing) | -**_Behiye Bedir - Pioneer 1 Member_** <br>
 
 ## 📚 Research Documantation
 
