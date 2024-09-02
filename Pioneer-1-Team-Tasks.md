@@ -1,7 +1,7 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
-<summary>28 Aug - 4 July</summary>
+<summary>📁 28 Aug - 4 July</summary>
 
 # 28 Aug - 4 July Weekly Tasks
 
@@ -70,3 +70,66 @@
 - [ ] Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
 
 </details>
+
+<details>
+<summary>📁 21 Aug - 28 Aug</summary>
+
+# 21 Aug - 28 Aug Weekly Tasks
+
+**👤 Enes** <br>
+- [x] DataCommit Bir başlangıç tarihi belirlenmeli w/Serkan Alc 
+- [x] DMG Data Awesome Reposu oluşturulacak
+- [x] 10 Adet awesome reposu incelenecek ve listelenecek. (Olumlu ve olumsuz yönler hakkında notlar alınacak.)
+
+**👤 Levent** <br>
+- [x] Konuşmacılara yazacaklar belirlenip yazılmaya başlanacak (0/2)
+- [x] Necati ile içerik hakkında konuş ve tam taslakları belirle
+- [x] İçeriğin sosyal medya ekibi ile paylaşılması
+- [x] Açıklama kısmı için key pointler belirlenecek (2/5)
+- [x] Android Contextra Dökümanı başlıkları düzenlenecek.
+
+**👤 Talha[Perfectionist]** <br>
+
+- [x] Haftalık linkedin anket paylaşımı yapılacak
+- [x] Haftalık 7 post paylaşımı
+- [x] İnstagram Canlı yayın event serisi oluşturulacak
+- [x] 10 Adet potansiyel konuşmacı belirlenecek
+- [x] 10 Adet sorulabilecek soru belirlenecek
+- [x] 5 Adet isim önerisi
+- [x] Gerekli veriler listeye eklenecek
+- [x] Oz Hakkında genel araştırma: Due: 23 Aug Friday
+- [x] Oz nedir?
+- [x] Biz nerelerde kullanabiliriz?
+- [x] Eksikleri neler?
+- [x] Biz nasıl destek olabiliriz?
+- [x] 10 bento hesabı incelenecek.
+- [x] Olumlu görülen bölümler not alınacak
+- [x] Olumsuz görülen bölümler not alınacak
+
+**👤 Behiye[Perfectionist]** <br>
+
+- [x] Haftalık linkedin anket fikri belirlenecek
+- [x] Diversity Canlı yayın event serisi oluşturulacak.
+- [x] 10 Adet potansiyel konuşmacı belirlenecek.
+- [x] 10 Adet kadınların sektörde yaşadığı zorluk hakkında konu belirlenecek.
+- [x] 5 Adet isim önerisi.
+- [x] Gerekli veriler listeye eklenecek
+ 
+**👤 Gizem** <br>
+- [x] Partner topluluk listesi oluşturulacak
+- [x] DataCommit 10 topluluk [enesmanan768@gmail.com](mailto:enesmanan768@gmail.com)
+- [x] Android eventi için 10 topluluk [srrlevent@gmail.com](mailto:srrlevent@gmail.com)
+- [x] iOS için bir etkinlik serisi planlanmalı.
+- [x] serisi için 5 adet soru hazırlanacak.
+- [x] serisi için 5 isim önerisi w/[Serkan Alc](mailto:aserkanalc@gmail.com)
+- [x] serisi için 10 kişilik bir konuşmacı listesi
+- [x] serisi için kapsamların belirleneceği bir tanıtım oluşturulması
+
+**👤 Kadir** <br>
+- [ ] SSS bitmiş olacak Due: 23 Aug Friday
+- [ ] Whatsapp Grup tanıtımı Due: 23 Aug Friday
+- [ ] 1 Reels hazırlanması
+- [ ] Alan bulma konusunda yardım amaçlı bir post design oluşturulacak Due: 23 Aug Friday
+
+</details>
+
