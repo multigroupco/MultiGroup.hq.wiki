@@ -3,7 +3,7 @@
 <details>
 <summary>📁 28 Aug - 4 July</summary>
 
-# 28 Aug - 4 July Weekly Tasks
+# 28 Aug - 04 July Weekly Tasks
 
 **👤 Enes** <br>
 - [ ] Data kanalı için 5 adet kaynak paylaşımı yapılacak
