@@ -11,5 +11,7 @@
 
 ## 📚 Research Documantation
 
-📌 [Zero To Hero Event Organizasyonu](https://docs.google.com/document/d/1yW4W32escudDhpf2w8kTGHnpGNNvF7Luk1yguCcBwG4/edit?usp=sharing) <br>
-📌 [SMART Hedefler](https://docs.google.com/document/d/1ISAKmUPG282N0-WtI3OVvn4OHTELa-_fwfq0ww62lws/edit?usp=sharing)<br>
+📌 [Zero To Hero Event Organizasyonu](https://docs.google.com/document/d/1yW4W32escudDhpf2w8kTGHnpGNNvF7Luk1yguCcBwG4/edit?usp=sharing) -**_Serkan Alc - Partner Manager_**
+ <br>
+📌 [SMART Hedefler](https://docs.google.com/document/d/1ISAKmUPG282N0-WtI3OVvn4OHTELa-_fwfq0ww62lws/edit?usp=sharing) -**_Serkan Alc - Partner Manager_**
+<br>
