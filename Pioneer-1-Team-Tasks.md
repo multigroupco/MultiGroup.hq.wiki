@@ -22,6 +22,7 @@
 - [ ] Ekip içi bir ekibe yararlı konu başkığı döküman halinde yazılacak.
 - [ ] Sticker konusunda son aşama sürecine geçilecek
 - [ ] Agile Nedir araştırılacak? 📖
+- [ ] DMG Perfection Team Renk seçimi hakkında çalışma
 
 
 **👤 Levent** <br>
@@ -39,6 +40,7 @@
 - [ ] Agile Nedir araştırılacak?📖
 - [ ] Ai Conference genel post paylaşım planı düzenlenecek
 - [ ] Sosyal Medya post kontrolü ve mitrik listesi çıkarılacak.
+- [ ] DMG Perfection Team Renk seçimi hakkında çalışma
 
 
 
@@ -50,6 +52,7 @@
 - [ ] Seçilen bir DMG süreci şemalaştırılacak. 
 - [ ] Bir Pioneer'ın süreci ile ilgili bir sunum.
 - [ ] Agile Nedir araştırılacak? 📖
+- [ ] DMG Perfection Team Renk seçimi hakkında çalışma
 
 **👤 Aysun** <br>
 
