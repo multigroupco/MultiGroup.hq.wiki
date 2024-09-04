@@ -31,7 +31,7 @@
 - [ ] Discord katılımcıları için en az 4 kaynak paylaşım yapılacak
 
 **👤 Talha[Perfectionist]** <br>
-- [ ] Oz dökümanını düzenleyip dökümanı kütüphaneye eklenebilecek şekilde düzenlenmesi.
+- [x] Oz dökümanını düzenleyip dökümanı kütüphaneye eklenebilecek şekilde düzenlenmesi.
 - [ ] Anket sonuçlarına göre anket paylaşım sayısı belirlenecek. Co-op w/ Behiye
 - [ ] "Bento vs herhangi seçilen bir platform" konusu değerlendirilecek ve çıktı alınacak.
 - [ ] Sosyal medya platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek.📖
