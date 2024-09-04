@@ -1,7 +1,7 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
-<summary>📁04 July - 11 July</summary>
+<summary>📁 04 July - 11 July</summary>
 
 # 04 July - 11 July Weekly Tasks
 
