@@ -1,6 +1,39 @@
 # DMG Pioneer 1 Team Tasks
 
-# 04 Aug - 11 July Weekly Tasks
+<details>
+<summary>📁04 July - 11 July</summary>
+
+# 04 July - 11 July Weekly Tasks
+
+**👤 Enes** <br>
+
+**👤 Taha[Perfectionist]** <br>
+
+**👤 Levent** <br>
+
+**👤 Talha[Perfectionist]** <br>
+
+**👤 Behiye[Perfectionist]** <br>
+
+**👤 Aysun** <br>
+ 
+**👤 Gizem** <br>
+
+- [ ] Uğur ile event için iletişim kurulacak
+
+**👤 Kadir** <br>
+
+**👤 Zehra** <br>
+
+**👤 Semanur** <br>
+
+- [ ] Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
+
+**👤 Naz** <br>
+
+- [ ] Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
+
+</details>
 
 <details>
 <summary>📁 28 Aug - 04 July</summary>
