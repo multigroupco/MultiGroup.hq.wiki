@@ -37,9 +37,9 @@
 - [ ] Sosyal medya platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek.📖
 - [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
 - [x] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
-- [ ] Agile Nedir araştırılacak?📖
+- [x] Agile Nedir araştırılacak?📖
 - [x] Ai Conference genel post paylaşım planı düzenlenecek
-- [ ] Sosyal Medya post kontrolü ve mitrik listesi çıkarılacak.
+- [x] Sosyal Medya post kontrolü ve mitrik listesi çıkarılacak.
 - [ ] DMG Perfection Team Renk seçimi hakkında çalışma
 
 
