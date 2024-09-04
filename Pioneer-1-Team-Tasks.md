@@ -63,7 +63,7 @@
 - [ ] Event için oluşturulabilecek kaynak veya kaynakçalar hakkında 5 fikir.
  
 **👤 Gizem** <br>
-- [ ] Etkinlik serisini tanıtmak adına konuşmacılar ile paylaşılabilecek açıklayıcı bir davet metni hazırlanması <br>
+- [x ] Etkinlik serisini tanıtmak adına konuşmacılar ile paylaşılabilecek açıklayıcı bir davet metni hazırlanması <br>
 - [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
 
 **👤 Kadir** <br>
