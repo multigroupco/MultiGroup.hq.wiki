@@ -6,11 +6,11 @@
 # 28 Aug - 04 July Weekly Tasks
 
 **👤 Enes** <br>
-- [ ] Data kanalı için 5 adet kaynak paylaşımı yapılacak
-- [ ] DMG Data Awesome reposu için bir mimari planı oluşturulacak
-- [ ] Ai Conf için 5 adet konuşmacı ile iletişim
-- [ ] Pr Guidline taslağı oluşturulacak
-- [ ] Konuşmacı bilgileri istenecek (Kullanılmasını istedikleri görsel, title, konuşma yapılacak konu)
+- [x] Data kanalı için 5 adet kaynak paylaşımı yapılacak
+- [x] DMG Data Awesome reposu için bir mimari planı oluşturulacak
+- [x] Ai Conf için 5 adet konuşmacı ile iletişim
+- [x] Pr Guidline taslağı oluşturulacak
+- [x] Konuşmacı bilgileri istenecek (Kullanılmasını istedikleri görsel, title, konuşma yapılacak konu)
 - [ ] Dokümantasyonları kütüphaneye eklenebilecek şekilde alt dokümantasyon gruplarına düzenlenecek.
 
 
