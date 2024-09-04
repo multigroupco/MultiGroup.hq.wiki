@@ -127,6 +127,7 @@
 - [x] serisi için 10 kişilik bir konuşmacı listesi
 - [x] serisi için kapsamların belirleneceği bir tanıtım oluşturulması
 
+
 **👤 Kadir** <br>
 - [ ] SSS bitmiş olacak Due: 23 Aug Friday
 - [ ] Whatsapp Grup tanıtımı Due: 23 Aug Friday
