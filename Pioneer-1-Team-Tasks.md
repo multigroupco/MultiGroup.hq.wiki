@@ -50,15 +50,14 @@
 
 
 **👤 Taha[Perfectionist]** <br>
-- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak.
-- [ ] DMG Vocabulary Sayfası için 10 kavram seçilip açıklamaları ile birlikte bir liste oluşturulacak.
-- [ ] Tuist dökümanı cumaya kadar tamamlanacak. **Not: özellikle vurgulanacak keypointler belirlenecek**
-- [ ] Google project management part 1 tamamlanacak
-- [ ] Ekip içi bir ekibe yararlı konu başkığı döküman halinde yazılacak.
-- [ ] Sticker konusunda son aşama sürecine geçilecek
-- [ ] Agile Nedir araştırılacak? 📖
+- [x] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak.
+- [x] DMG Vocabulary Sayfası için 10 kavram seçilip açıklamaları ile birlikte bir liste oluşturulacak.
+- [x] Tuist dökümanı cumaya kadar tamamlanacak. **Not: özellikle vurgulanacak keypointler belirlenecek**
+- [x] Google project management part 1 tamamlanacak
+- [x] Ekip içi bir ekibe yararlı konu başkığı döküman halinde yazılacak.
+- [x] Sticker konusunda son aşama sürecine geçilecek
+- [x] Agile Nedir araştırılacak? 📖
 - [ ] DMG Perfection Team Renk seçimi hakkında çalışma
-
 
 **👤 Levent** <br>
 - [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
