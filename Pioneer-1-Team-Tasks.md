@@ -19,7 +19,7 @@
  
 **👤 Gizem** <br>
 
-- [x ] Uğur ile event için iletişim kurulacak
+- [x] Uğur ile event için iletişim kurulacak
 
 **👤 Kadir** <br>
 
