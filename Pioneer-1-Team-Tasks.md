@@ -97,7 +97,7 @@
  
 **👤 Gizem** <br>
 - [x] Etkinlik serisini tanıtmak adına konuşmacılar ile paylaşılabilecek açıklayıcı bir davet metni hazırlanması <br>
-- [ ] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
+- [x] Ai Conference için hazırlanacak sticker setleri adına bir çalışma yapılacak
 
 **👤 Kadir** <br>
 **👤 Zehra** <br>
