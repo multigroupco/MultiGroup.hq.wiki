@@ -80,7 +80,7 @@
 - [x] Anket sonuçlarına göre anket paylaşım sayısı belirlenecek. Co-op w/ Behiye
 - [X] "Bento vs herhangi seçilen bir platform" konusu değerlendirilecek ve çıktı alınacak.
 - [ ] Sosyal medya platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek.📖
-- [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
+- [x] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
 - [x] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
 - [x] Agile Nedir araştırılacak?📖
 - [x] Ai Conference genel post paylaşım planı düzenlenecek
