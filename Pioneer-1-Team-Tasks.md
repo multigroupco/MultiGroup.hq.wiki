@@ -78,7 +78,7 @@
 **👤 Talha[Perfectionist]** <br>
 - [x] Oz dökümanını düzenleyip dökümanı kütüphaneye eklenebilecek şekilde düzenlenmesi.
 - [x] Anket sonuçlarına göre anket paylaşım sayısı belirlenecek. Co-op w/ Behiye
-- [ ] "Bento vs herhangi seçilen bir platform" konusu değerlendirilecek ve çıktı alınacak.
+- [X] "Bento vs herhangi seçilen bir platform" konusu değerlendirilecek ve çıktı alınacak.
 - [ ] Sosyal medya platform algoritmaları detaylı bir şekilde araştırılacak ve paylaşım planları buna göre düzenlenecek.📖
 - [ ] DMG'nin teknik içerikleri incelenecek ve sen kendin için bir teknik içerik çıkarsan bu nasıl olur sunum oluşturulacak.
 - [x] İnstagram için ekip içi beğenilen içeriklerin atılacağım bir chatgroup açılacak.
