@@ -14,6 +14,14 @@
 
 **👤 Levent** <br>
 
+- [ ] Mobile developer summit için 5 konuşmacı listeye eklenecek
+- [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
+- [ ] Etkinlik başlangıç tarih önerileri belirlenecek.
+- [ ] Android Contextra motto araştırması.
+- [ ] Mobile Developer summitte bir katılımcı olarak yeni tanıtılacak bir eventi(Android Contextra) nasıl görmek istersen o şekilde bir tanıtım taslağı.
+
+
+
 **👤 Talha[Perfectionist]** <br>
 
 **👤 Behiye[Perfectionist]** <br>
