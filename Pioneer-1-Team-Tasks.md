@@ -6,6 +6,9 @@
 # 04 July - 11 July Weekly Tasks
 
 **👤 Enes** <br>
+- [ ] Data ekibi için ortak toplantı tarihi berlirle
+- [ ] Awesome reposu için iyileştirmeler ve ilk kaynakların yerleştirilmesi
+- [ ] Awesome reposu oluşturuken önemli olan şeyleri listele 
 
 **👤 Taha[Perfectionist]** <br>
 
