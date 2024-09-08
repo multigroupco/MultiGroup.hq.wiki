@@ -24,6 +24,9 @@
 
 **👤 Talha[Perfectionist]** <br>
 
+- [ ] Post paylaşım Algoritması oluşturulacak.
+
+
 **👤 Behiye[Perfectionist]** <br>
 
 **👤 Aysun** <br>
