@@ -8,7 +8,8 @@
 **👤 Serkan** <br>
 
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
-- [x] DMG kütüphane sekmesi düzenlenecek.
+- [ ] DMG kütüphane sekmesi düzenlenecek.
+- [ ] DMG Data Awesome Reposu için tasarım taslağı oluşturulacak
 
 **👤 Enes** <br>
 - [x] Data ekibi için ortak toplantı tarihi berlirle
