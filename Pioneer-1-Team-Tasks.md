@@ -22,6 +22,8 @@
 
 **👤 Taha[Perfectionist]** <br>
 
+- [x] Yeni kedi stickerları tasarlanacak
+
 **👤 Levent** <br>
 
 - [ ] Mobile developer summit için 5 konuşmacı listeye eklenecek
