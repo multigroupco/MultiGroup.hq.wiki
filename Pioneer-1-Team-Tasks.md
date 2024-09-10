@@ -10,9 +10,9 @@
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
 
 **👤 Enes** <br>
-- [ ] Data ekibi için ortak toplantı tarihi berlirle
-- [ ] Awesome reposu için iyileştirmeler ve ilk kaynakların yerleştirilmesi
-- [ ] Awesome reposu oluşturuken önemli olan şeyleri listele 
+- [x] Data ekibi için ortak toplantı tarihi berlirle
+- [x] Awesome reposu için iyileştirmeler ve ilk kaynakların yerleştirilmesi
+- [x] Awesome reposu oluşturuken önemli olan şeyleri listele 
 
 **👤 Taha[Perfectionist]** <br>
 
@@ -65,7 +65,7 @@
 - [x] Ai Conf için 5 adet konuşmacı ile iletişim
 - [x] Pr Guidline taslağı oluşturulacak
 - [x] Konuşmacı bilgileri istenecek (Kullanılmasını istedikleri görsel, title, konuşma yapılacak konu)
-- [ ] Dokümantasyonları kütüphaneye eklenebilecek şekilde alt dokümantasyon gruplarına düzenlenecek.
+- [x] Dokümantasyonları kütüphaneye eklenebilecek şekilde alt dokümantasyon gruplarına düzenlenecek.
 
 
 **👤 Taha[Perfectionist]** <br>
