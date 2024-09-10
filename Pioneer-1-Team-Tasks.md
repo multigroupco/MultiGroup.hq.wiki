@@ -8,6 +8,7 @@
 **👤 Serkan** <br>
 
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
+- [x] DMG kütüphane sekmesi düzenlenecek.
 
 **👤 Enes** <br>
 - [x] Data ekibi için ortak toplantı tarihi berlirle
