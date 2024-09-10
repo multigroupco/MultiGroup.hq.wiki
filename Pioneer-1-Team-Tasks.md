@@ -10,6 +10,7 @@
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
 - [ ] DMG kütüphane sekmesi düzenlenecek.
 - [ ] DMG Data Awesome Reposu için tasarım taslağı oluşturulacak
+- [ ] Pioneer B Grubu için atılacak mail revizesi yapıalcak
 
 **👤 Enes** <br>
 - [x] Data ekibi için ortak toplantı tarihi berlirle
@@ -41,6 +42,7 @@
 **👤 Gizem** <br>
 
 - [x] Uğur ile event için iletişim kurulacak
+- [ ] Pioneer B Grubu için atılacak olumlu ve olumsuz mailleri oluşturulacak
 
 **👤 Kadir** <br>
 
