@@ -19,3 +19,7 @@
  <br>
 📌 [SMART Hedefler](https://docs.google.com/document/d/1ISAKmUPG282N0-WtI3OVvn4OHTELa-_fwfq0ww62lws/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_**
 <br>
+
+## 📨 Mail Template
+
+📌 [Pioneer Team Up Mail template](https://docs.google.com/document/d/1amEztVcWlRBmese_G-i7S9XMeHa9LSMS9AlqKNcrW78/edit?usp=sharing) | -**_Gizem Şahin - Associate Member_**
