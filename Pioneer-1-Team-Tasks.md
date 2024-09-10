@@ -5,17 +5,16 @@
 
 # 04 July - 11 July Weekly Tasks
 
+**👤 Serkan** <br>
+
+- [x] Reels boyutu için özel tasarım şablonu oluşturulacak
+
 **👤 Enes** <br>
 - [ ] Data ekibi için ortak toplantı tarihi berlirle
 - [ ] Awesome reposu için iyileştirmeler ve ilk kaynakların yerleştirilmesi
 - [ ] Awesome reposu oluşturuken önemli olan şeyleri listele 
 
 **👤 Taha[Perfectionist]** <br>
-- [ ] Cat Sticker List
-- [ ] Stickerların Gruplandırılması Risk ve İstek Listelerine Göre Basıma Hazırlanması
-- [ ] Prometheus Araştırılıp Tasarımı Hazırlanacak
-- [ ] DMG Vocabulary 10 kelime daha eklenecek
-
 
 **👤 Levent** <br>
 
@@ -29,8 +28,9 @@
 
 **👤 Talha[Perfectionist]** <br>
 
+- [ ] Mobile Developer Summit için post paylaşım planı oluşturulacak
+- [ ] Sosyal medya çift alan paylaşımlarının etkisi araştırılacak
 - [ ] Post paylaşım Algoritması oluşturulacak.
-
 
 **👤 Behiye[Perfectionist]** <br>
 
