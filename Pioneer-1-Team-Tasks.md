@@ -11,6 +11,11 @@
 - [ ] Awesome reposu oluşturuken önemli olan şeyleri listele 
 
 **👤 Taha[Perfectionist]** <br>
+- [ ] Cat Sticker List
+- [ ] Stickerların Gruplandırılması Risk ve İstek Listelerine Göre Basıma Hazırlanması
+- [ ] Prometheus Araştırılıp Tasarımı Hazırlanacak
+- [ ] DMG Vocabulary 10 kelime daha eklenecek
+
 
 **👤 Levent** <br>
 
