@@ -8,11 +8,11 @@
 **👤 Serkan** <br>
 
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
-- [ ] DMG kütüphane sekmesi düzenlenecek.
+- [x] DMG kütüphane sekmesi düzenlenecek.
 - [ ] DMG Data Awesome Reposu için tasarım taslağı oluşturulacak
-- [ ] Pioneer B Grubu için atılacak mail revizesi yapıalcak
+- [x] Pioneer B Grubu için atılacak mail revizesi yapıalcak
 - [ ] Mobile Developer Summit paylaşımcı listesi oluşturulacak
-- [ ] Mobile Developer Summit için Softtech ile iletişim tamamlanacak.
+- [x] Mobile Developer Summit için Softtech ile iletişim tamamlanacak.
 - [ ] Mobile Developer Summit için Appcircle ile iletişim tamamlanacak.
 
 **👤 Enes** <br>
