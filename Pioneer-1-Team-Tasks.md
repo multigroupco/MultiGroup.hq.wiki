@@ -47,7 +47,7 @@
 **👤 Gizem** <br>
 
 - [x] Uğur ile event için iletişim kurulacak
-- [ ] Pioneer B Grubu için atılacak olumlu ve olumsuz mailleri oluşturulacak
+- [x] Pioneer B Grubu için atılacak olumlu ve olumsuz mailleri oluşturulacak
 
 **👤 Kadir** <br>
 
