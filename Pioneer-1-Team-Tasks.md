@@ -1,6 +1,56 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁 11 July - 18 July</summary>
+
+# 11 July - 18 July Weekly Tasks
+
+**👤 Serkan** <br>
+
+
+**👤 Enes** <br>
+
+
+**👤 Taha[Perfectionist]** <br>
+
+
+
+**👤 Levent** <br>
+
+
+**👤 Talha[Perfectionist]** <br>
+
+
+**👤 Behiye[Perfectionist]** <br>
+
+**👤 Aysun** <br>
+
+- [ ] Etkinlik başlangıç tarihi belirlenmesi
+ 
+**👤 Gizem** <br>
+
+**👤 Kadir** <br>
+
+**👤 Zehra** <br>
+
+**👤 Semanur** <br>
+
+- [ ] Flutter ile ilgili Network event serisi temelleri oluşturulacak - Dökümantasyona başlanacak
+- [ ] Flutter üzerine konuşmaya davet edebileceğimiz 10 konuşmacı önerisi
+- [ ] Bu seri için 5 Adet yaratıcı isim önerisi.
+- [ ] Konuşmacılara gönderilecek davet metni.
+- [ ] Etkinliğin bir tanımı oluşturulacak ve keywordler belirlenecek.
+
+**👤 Naz** <br>
+
+- [ ] 10 Reels örneği bulman.
+- [ ] Çekilmesi adına örnek oluşturulabilecek etkinlik veya konser fotoğrafı belirlenmesi.
+- [ ] Geçmiş etkinlik fotoğraflarımıza bakıp eksik analizi.
+
+</details>
+
+
+<details>
 <summary>📁 04 July - 11 July</summary>
 
 # 04 July - 11 July Weekly Tasks
