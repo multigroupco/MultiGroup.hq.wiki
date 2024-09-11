@@ -9,9 +9,9 @@
 
 - [x] Reels boyutu için özel tasarım şablonu oluşturulacak
 - [x] DMG kütüphane sekmesi düzenlenecek.
-- [ ] DMG Data Awesome Reposu için tasarım taslağı oluşturulacak
+- [x] DMG Data Awesome Reposu için tasarım taslağı oluşturulacak
 - [x] Pioneer B Grubu için atılacak mail revizesi yapıalcak
-- [ ] Mobile Developer Summit paylaşımcı listesi oluşturulacak
+- [x] Mobile Developer Summit paylaşımcı listesi oluşturulacak
 - [x] Mobile Developer Summit için Softtech ile iletişim tamamlanacak.
 - [x] Mobile Developer Summit için Appcircle ile iletişim tamamlanacak.
 
@@ -26,10 +26,10 @@
 
 **👤 Levent** <br>
 
-- [ ] Mobile developer summit için 5 konuşmacı listeye eklenecek
+- [x] Mobile developer summit için 5 konuşmacı listeye eklenecek
 - [ ] Android Contextra için Necati ile online bir toplantı planlanacak. _w/Serkan Alc_
-- [ ] Etkinlik başlangıç tarih önerileri belirlenecek.
-- [ ] Android Contextra motto araştırması.
+- [x] Etkinlik başlangıç tarih önerileri belirlenecek.
+- [x] Android Contextra motto araştırması.
 - [ ] Mobile Developer summitte bir katılımcı olarak yeni tanıtılacak bir eventi(Android Contextra) nasıl görmek istersen o şekilde bir tanıtım taslağı.
 
 
