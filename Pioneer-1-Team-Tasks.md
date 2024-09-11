@@ -13,7 +13,7 @@
 - [x] Pioneer B Grubu için atılacak mail revizesi yapıalcak
 - [ ] Mobile Developer Summit paylaşımcı listesi oluşturulacak
 - [x] Mobile Developer Summit için Softtech ile iletişim tamamlanacak.
-- [ ] Mobile Developer Summit için Appcircle ile iletişim tamamlanacak.
+- [x] Mobile Developer Summit için Appcircle ile iletişim tamamlanacak.
 
 **👤 Enes** <br>
 - [x] Data ekibi için ortak toplantı tarihi berlirle
