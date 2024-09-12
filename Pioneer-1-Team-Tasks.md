@@ -7,12 +7,20 @@
 
 **👤 Serkan** <br>
 
+- [ ] Android Awesome reposu oluşturulacak **12 Eylül**
+- [ ] Ekip task dağıtımı tamamlanacak **12 Eylül**
+- [ ] Social Media highlight story serisi düzenlenecek - Dökümante edilecek
+- [ ] Story serisi için en az 5 sayfa incelenecek.
+- [ ] DMG Sticker sosyal medya platformları düzenlenecek.
+- [ ] DMG Creative planı düzenlenecek.
+- [ ] Pioneer B Grubu duyuruları yapıalcak - tanışma günü planlanacak - Platformlar oluşturulacak.
+
+
 
 **👤 Enes** <br>
 
 
 **👤 Taha[Perfectionist]** <br>
-
 
 
 **👤 Levent** <br>
