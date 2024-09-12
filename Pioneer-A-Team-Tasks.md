@@ -14,6 +14,7 @@
 - [ ] DMG Sticker sosyal medya platformları düzenlenecek.
 - [ ] DMG Creative planı düzenlenecek.
 - [ ] Pioneer B Grubu duyuruları yapıalcak - tanışma günü planlanacak - Platformlar oluşturulacak.
+- [x] Mobile Developer Summit post paylaşım tasarımları tamamlanacak **12 Eylül**
 
 
 
