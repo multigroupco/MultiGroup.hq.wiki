@@ -32,6 +32,9 @@
 
 **👤 Behiye[Perfectionist]** <br>
 
+- [ ] Diversity eventi hakkında konuşmacılar ile iletişime geçilmeye başlanacak - 3 konuşmacı ile iletişim
+
+
 **👤 Aysun** <br>
 
 - [ ] Etkinlik başlangıç tarihi belirlenmesi
