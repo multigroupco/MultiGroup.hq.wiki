@@ -23,6 +23,9 @@
 
 **👤 Taha[Perfectionist]** <br>
 
+- [ ] Bastırılacak stickerlar hakkında son onay sürecine girilecek
+- [ ] Crative team ilk task tamamlanacak. 
+
 
 **👤 Levent** <br>
 
