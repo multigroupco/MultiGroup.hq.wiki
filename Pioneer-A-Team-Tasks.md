@@ -58,9 +58,14 @@
  
 **👤 Gizem** <br>
 
+- [ ] iOS event serisi son konuşmalara göre güncellenecek.
+- [ ] İK Serisi ilk konuşmacısı kesinleştirilecek
+
 **👤 Kadir** <br>
 
 **👤 Zehra** <br>
+
+- [ ] Diversity event içeriklerine destek verielcek
 
 **👤 Semanur** <br>
 
