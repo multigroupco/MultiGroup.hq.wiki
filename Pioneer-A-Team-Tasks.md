@@ -20,6 +20,9 @@
 
 **👤 Enes** <br>
 
+- [ ] Ai conference için Data commit tanıtım içeriği.
+- [ ] Ai conference için Data Science Awesoem Reposu tanıtım içeriği.
+
 
 **👤 Taha[Perfectionist]** <br>
 
