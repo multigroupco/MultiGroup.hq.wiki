@@ -58,7 +58,7 @@
  
 **👤 Gizem** <br>
 
-- [ ] iOS event serisi son konuşmalara göre güncellenecek.
+- [x] iOS event serisi son konuşmalara göre güncellenecek.
 - [ ] İK Serisi ilk konuşmacısı kesinleştirilecek
 
 **👤 Kadir** <br>
