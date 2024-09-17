@@ -22,6 +22,8 @@
 
 - [ ] Ai conference için Data commit tanıtım içeriği.
 - [ ] Ai conference için Data Science Awesoem Reposu tanıtım içeriği.
+- [ ] Data Awesome reposu güncellenmeye başlanıcak
+
 
 
 **👤 Taha[Perfectionist]** <br>
