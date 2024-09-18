@@ -1,75 +1,55 @@
 # MultiPedia 📘
 
 ### Giriş
-#### 📘MultiPedia:
+- **📘 MultiPedia:**
 Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların detaylı açıklamalarını sunan kapsamlı bir sözlüktür. Bu kaynak, ekosistem içindeki teknik terimleri ve süreçleri daha iyi anlamanızı sağlar.
 
 ### Alt Disiplinlerimiz 🔄
 
-#### ⏳İnactive Folks:
-Topluluk içerisinde uzun süredir aktif olmayan veya projelere ve etkinliklere katılım göstermeyen üyeleri tanımlayan bir terimdir. Bu grup genellikle geçici olarak pasif durumda olan, ancak geri dönme potansiyeli taşıyan üyeleri içerir.
+- **⏳ Inactive Folks**: Topluluk içerisinde uzun süredir aktif olmayan veya projelere katılım göstermeyen üyeleri tanımlayan bir terimdir.
+  
+- **🚀 Pioneer Team**: Üniversite öğrencileri ve Junior developer'lardan oluşan bir alt ekip olup, eleme ve eğitim süreçlerini kapsar.
 
-#### 🚀Pioneer Team:
-Üniversite öğrencileri ve Junior developer'lardan oluşan bir alt ekip olup, eleme ve eğitim süreçlerini kapsar. Üyeler, mentorlar eşliğinde teknik becerilerini geliştirir ve bir sonraki seviyeye geçme fırsatını elde ederler.
+- **🌍 Striders Team**: Kendi etkinliklerine katılmanın yanı sıra dış etkinliklerde network oluşturan ve deneyim kazanan bir ekiptir.
 
-#### 🌍Striders Team:
-Bu ekip, sadece kendi etkinliklerine katılmakla kalmaz, aynı zamanda dış etkinliklere de katılarak yeni networkler edinir ve ilham alır. Kazandıkları deneyimleri, kendi etkinliklerinde kullanarak daha başarılı etkinlikler düzenlemeyi hedeflerler.
+- **🌟 Perfection Team**: Üniversitenin ilk yıllarındaki öğrencilerden oluşan ve sürekli gelişim hedefleyen dinamik bir ekip.
 
-#### 🌟Perfection Team:
-Developer Multi Group’un genç ve dinamik ekibi olan bu grup, üniversitenin ilk yıllarındaki öğrencilerden oluşur. Hem teknik bilgi birikimlerini hem de düşünce yapılarını sürekli geliştirerek uzun soluklu başarıya hazırlanırlar.
+- **🎨 Culture Team**: Topluluğun kültürel vizyonunu koruyan ve üyeler arasında güçlü ilişkiler kurmayı hedefleyen ekiptir.
 
-#### 🎨Culture Team:
-Organizasyonun kültürel vizyonunu canlı tutmayı ve topluluk içinde güçlü, olumlu ilişkiler kurmayı hedefler. Kültürel kimliği koruyarak paydaşların kendilerini değerli hissetmelerini sağlar.
+### Etkinliklerimiz 🎤
 
-### Etkinliklerimiz 🎤 
+- **📹 Android Contextra**: Mid-level ve senior Android geliştiricilere yönelik ileri düzey teknik içerik üreten bir YouTube serisidir.
 
-#### 📹Android Contextra:
-Mid-level ve senior Android geliştiricilere yönelik ileri düzey teknik içerik üretmeyi amaçlayan bir YouTube serisidir. Bu etkinlik serisinde, daha deneyimli konuşmacılar aracılığıyla Android geliştirme dünyasında derinlemesine bilgiler ve pratik deneyimler paylaşılır.
+- **🎓 Conf Etkinlikleri**: Uzman konuşmacılarla yapılan konu odaklı konferanslardır.
 
-#### 🎓Conf Etkinlikleri:
-Belirli bir konuya odaklanan ve alanında uzman konuşmacıların bilgi ve deneyimlerini paylaştığı konferanslardır.
+- **🤝 Networking Etkinlikleri**: Katılımcıların birbirleriyle tanışmasını ve profesyonel bağlantılar kurmasını sağlar.
 
-#### 🤝Networking Etkinlikleri:
-Katılımcıların birbiriyle tanışmasını, deneyim paylaşmasını ve profesyonel bağlantılar kurmasını sağlamak amacıyla düzenlenir.
+- **🏢 Zone Etkinlikleri**: Sponsorlar desteğiyle gerçekleştirilen etkinliklerdir.
 
-#### 🏢Zone Etkinlikleri:
-Ana sponsorların destekleriyle düzenlenen etkinliklerdir. Sponsorlar mekân ve ikram hizmetleri sağlayarak etkinliğin başarısını destekler.
+- **📱 MoDe Etkinlikleri**: Mobil geliştiricilere yönelik etkinlik serisidir.
 
-#### 📱MoDe Etkinlikleri:
-Mobil geliştiricilere yönelik olan bu etkinlikler, onların teknik ve profesyonel gelişimlerine katkı sağlamayı amaçlar.
+### DMG Dynamics 🌍
 
-### DMG Dynamics 🌍 
+- **☕️ BuyMeCoffee**: Topluluğa ve projelere destek olmak isteyenler için oluşturulmuş bir platform.
+  
+- **🛠️ Milestone Paylaşımlar**: Katılımın zorunlu olduğu önemli süreç paylaşımlarıdır.
 
-#### ☕️BuyMeCoffee:
-Topluluğa ve projelere destek olmak isteyenler için oluşturulmuş bir platformdur. Üyeler, sponsorluklarını üstlenerek bootcampler başlatabilirler.
-
-#### 🛠️Milestone Paylaşımlar:
-Topluluk içinde katılımın zorunlu olduğu kritik paylaşımlardır. Bu paylaşımlar, süreçlerin önemli noktalarını işaret eder ve aktif katılım gerektirir.
-
-#### ⚖️Diversity:
-Developer MultiGroup'da çeşitliliği ifade eder. Katılımcıların cinsiyet, etnik köken, yaş gibi farklı özelliklerini kapsayan bir yapı sunar.
+- **⚖️ Diversity**: Developer MultiGroup’da çeşitliliği destekleyen bir yapıdır.
 
 ### Rollerimiz 🎯
 
-#### 🎓Associate:
-Pioneers sürecini başarıyla tamamlamış ya da 4 yılı aşkın sektör deneyimine sahip üyelerden oluşur.
+- **🎓 Associate**: Pioneers sürecini tamamlamış veya sektör deneyimi olan üyelerden oluşur.
 
-#### 🌟Partner Manager:
-Topluluğun dış ilişkilerini güçlendiren ve yeni fırsatlar yaratan kilit bir rol üstlenir.
+- **🌟 Partner Manager**: Topluluğun dış ilişkilerini yönetir ve yeni fırsatlar yaratır.
 
-#### 🔗Networker:
-Etkinliklerde insanlarla bağlantı kurarak, ilişkiler geliştiren ve işbirliği fırsatları oluşturan kişidir.
+- **🔗 Networker**: Etkinliklerde insanlarla bağlantı kurarak işbirliği fırsatları oluşturan kişidir.
 
-#### 🧑‍🏫Mentor:
-Bilgi ve deneyimlerini paylaşarak diğer kişilere rehberlik eden ve gelişimlerine katkı sağlayan kişidir.
+- **🧑‍🏫 Mentor**: Diğer kişilere rehberlik eden ve gelişimlerine katkı sağlayan deneyimli kişidir.
 
-#### 📅Organizer:
-Etkinlikleri planlayan, koordine eden ve katılımcılarla iletişimi sağlayarak süreci yöneten kişidir.
+- **📅 Organizer**: Etkinlikleri planlayan ve yöneten kişidir.
 
 ### Partnerlerimiz 🤝
 
-#### 🎨PERSEVA:
-Her ürünü el işçiliği ile özel olarak üreten bir işletmedir. Özgün tasarımlar ve titizlikle hazırlanan ürünlerle kaliteyi ön plana çıkarır.
+- **🎨 PERSEVA**: El işçiliği ile özel tasarımlar sunan bir işletmedir.
 
-#### 🐾MultiGroup Nest:
-Sokak hayvanlarına mama, barınak ve aşı ihtiyaçlarını karşılamak amacıyla kurulmuş bir oluşumdur. Amacı, onlara güvenli ve sağlıklı bir yaşam sunmaktır.
+- **🐾 MultiGroup Nest**: Sokak hayvanlarına yardım eden bir oluşumdur.
