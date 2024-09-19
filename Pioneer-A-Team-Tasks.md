@@ -20,9 +20,9 @@
 
 **👤 Enes** <br>
 
-- [ ] Ai conference için Data commit tanıtım içeriği.
-- [ ] Ai conference için Data Science Awesoem Reposu tanıtım içeriği.
-- [ ] Data Awesome reposu güncellenmeye başlanıcak
+- [x] Ai conference için Data Commit tanıtım içeriği.
+- [x] Ai conference için Data Science Awesome reposu tanıtım içeriği.
+- [x] Data Awesome reposu güncellenmeye başlanacak
 
 
 
