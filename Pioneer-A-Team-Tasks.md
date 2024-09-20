@@ -40,7 +40,7 @@
 - [ ] Twitter & instagram bize benzeyen ve belli bir takipçi sayısına ulaşmış 5 hesap neler yapmış incelenecek
 - [ ] Bizim sosyal medya sürecimizde ne hatalı gidiyor minimum 5 madde
 - [ ] Bizim sosyal medya sürecimizde hatalı giden bölümü nasıl düzeltebilirdik minimum 5 madde
-- [ ] DMG social media metrik kontrolü
+- [x] DMG social media metrik kontrolü
 - [ ] DMG Sticker ve DMG Nest profillerine uyan 5 adet sosyal medya sayfası incelenecek - hangi hamleleri güzel hangi hamleleri kötü
 - [ ] Call for speaker formu düzenlecenek
  
