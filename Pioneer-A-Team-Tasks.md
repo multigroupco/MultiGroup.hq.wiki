@@ -41,7 +41,7 @@
 - [x] Bizim sosyal medya sürecimizde ne hatalı gidiyor minimum 5 madde
 - [x] Bizim sosyal medya sürecimizde hatalı giden bölümü nasıl düzeltebilirdik minimum 5 madde
 - [x] DMG social media metrik kontrolü
-- [ ] DMG Sticker ve DMG Nest profillerine uyan 5 adet sosyal medya sayfası incelenecek - hangi hamleleri güzel hangi hamleleri kötü
+- [x] DMG Sticker ve DMG Nest profillerine uyan 5 adet sosyal medya sayfası incelenecek - hangi hamleleri güzel hangi hamleleri kötü
 - [ ] Call for speaker formu düzenlecenek
  
 
