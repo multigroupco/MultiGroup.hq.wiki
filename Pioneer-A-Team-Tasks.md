@@ -28,9 +28,11 @@
 **👤 Behiye[Perfectionist]** <br>
 
 **👤 Aysun** <br>
-- [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak.
+- [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak. \Gizem
 
 **👤 Gizem** <br>
+- [ ] iOS Serisi için son düzenlemeler yapılacak
+- [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak. \Aysun
 
 **👤 Kadir** <br>
 - [ ] Siber Güvenlik repo için kaynaklar derlenecek
