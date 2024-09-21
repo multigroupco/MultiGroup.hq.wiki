@@ -31,6 +31,8 @@
 **👤 Gizem** <br>
 
 **👤 Kadir** <br>
+- [ ] Siber Güvenlik repo için kaynaklar derlenecek
+- [ ] Instagram için reels çalışmaları sağlanacak
 
 **👤 Zehra** <br>
 
