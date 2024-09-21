@@ -22,6 +22,8 @@
 **👤 Levent** <br>
 
 **👤 Talha[Perfectionist]** <br>
+- [ ] 24 Eylül'e Sticcker sayfası taslaklağı hazırlanacak
+- [ ] Sticker Sayfası ile ilgili dökümanlar hazırlanacak
 
 **👤 Behiye[Perfectionist]** <br>
 
