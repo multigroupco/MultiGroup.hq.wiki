@@ -1,4 +1,36 @@
 # DMG Pioneer 1 Team Tasks
+<details>
+<summary>📁 18 July - 25 July</summary>
+
+# 18 July - 11 July Weekly Tasks
+
+**👤 Serkan** <br>
+
+**👤 Enes** <br>
+
+**👤 Taha[Perfectionist]** <br>
+
+**👤 Levent** <br>
+
+**👤 Talha[Perfectionist]** <br>
+
+**👤 Behiye[Perfectionist]** <br>
+
+**👤 Aysun** <br>
+- [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak.
+
+**👤 Gizem** <br>
+
+**👤 Kadir** <br>
+
+**👤 Zehra** <br>
+
+**👤 Semanur** <br>
+
+**👤 Naz** <br>
+
+
+</details>
 
 <details>
 <summary>📁 11 July - 18 July</summary>
