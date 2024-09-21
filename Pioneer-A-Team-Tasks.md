@@ -9,8 +9,8 @@
 **👤 Enes** <br>
 - [ ] Data Commit Mail Taslağı w/Serkan Alc
 - [ ] AI Conf. data standında neler olmalının listesi çıkarılacak
-- [ ] Awesoeme repo yapı finalize edilecek, extra kaynaklar eklenecek
-- [ ] Awesoeme dokümanı neyi neden yapıldı şeklinde güncellenecek
+- [ ] Awesome repo yapı finalize edilecek, extra kaynaklar eklenecek
+- [ ] Awesome dokümanı neyi neden yapıldı şeklinde güncellenecek
 - [ ] Discord için kaynak paylaşımı yapılacak
 
 **👤 Taha[Perfectionist]** <br>
