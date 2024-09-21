@@ -37,7 +37,9 @@
 - [ ] Instagram için reels çalışmaları sağlanacak
 
 **👤 Zehra** <br>
-
+- [ ] Diversity Etkinliği için Başlık bulunacak 
+- [ ] Diversity Etkinliği için Erkek konuşmacı listesi hazırlanacak
+- [ ] Diversity Etkinliği için tutorial döküman hazırlanacak
 **👤 Semanur** <br>
 
 **👤 Naz** <br>
