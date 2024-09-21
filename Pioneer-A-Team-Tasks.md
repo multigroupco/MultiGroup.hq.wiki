@@ -9,6 +9,9 @@
 **👤 Enes** <br>
 
 **👤 Taha[Perfectionist]** <br>
+- [ ] DMG Sticker için sosyal medya ve fiyatlandırma yapılacak 
+- [ ] MultiPedia için yeni Kavramlar eklenecek
+- [ ] Creative için hazırlanan ticketlar değerlendirilip tamamlanacak \\Serkan
 
 **👤 Levent** <br>
 
