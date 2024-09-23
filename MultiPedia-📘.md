@@ -50,6 +50,6 @@ Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların det
 
 ### Partnerlerimiz 🤝
 
-- **🎨 PERSEVA**: El işçiliği ile özel tasarımlar sunan bir işletmedir.
+- **🎨 PERSEVA**: El emeği ve sanatı ön plana çıkaran, her ürünü el işçiliği ile özel olarak üreten MultiGroup işletmesidir. Özgün tasarımlarla titizlikle hazırlanan ürünler, kalite ve benzersizliği öncelik haline getirir.
 
-- **🐾 MultiGroup Nest**: Sokak hayvanlarına yardım eden bir oluşumdur.
+- **🐾 MultiGroup Nest**: Sokaklardaki patili dostlarımızın mama, barınak ve aşı ihtiyaçlarını karşılamak için kurulmuş bir oluşumdur. Amacı sokak hayvanlarına daha güvenli ve sağlıklı bir yaşam sunarak kalıcı çözümler üretmektir. Topluluk olarak onlara destek veriyor ve sıcak bir yuva sağlamaya çalışıyoruz.
