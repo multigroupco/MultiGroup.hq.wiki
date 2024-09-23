@@ -30,7 +30,7 @@ Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların det
 
 ### DMG Dynamics 🌍
 
-- **☕️ BuyMeCoffee**: Topluluğa ve projelere destek olmak isteyenler için oluşturulmuş bir platform.
+- **☕️ BuyMeCoffee**: Topluluğa ve projelere destek olmak isteyenler için oluşturulmuş bir platformdur.
   
 - **🛠️ Milestone Paylaşımlar**: Katılımın zorunlu olduğu önemli süreç paylaşımlarıdır.
 
