@@ -26,6 +26,9 @@
 - [ ] Sticker Sayfası ile ilgili dökümanlar hazırlanacak
 
 **👤 Behiye[Perfectionist]** <br>
+- [ ] Twitter şablonu kullanarak paylaşım yapan instagram sayfaları incelenecek İyi ve kötü yanları değerlendirilecek
+- [ ] Diversity programı için isim belirlenecek
+- [ ] Diversity programı için makale örnekleri araştırılacak
 
 **👤 Aysun** <br>
 - [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak. \Gizem
