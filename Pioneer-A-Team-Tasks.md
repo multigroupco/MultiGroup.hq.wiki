@@ -35,8 +35,8 @@
 - [ ] Hr Break için 23 Eylül'e kadar 5 konuşmacıdan onay alınacak. \Gizem
 
 **👤 Gizem** <br>
-- [ ] iOS Serisi için son düzenlemeler yapılacak
-- [ ] Hr Break için 1 Konuşmacı Kesinleştirilecek
+- [x] iOS Serisi için son düzenlemeler yapılacak
+- [x] Hr Break için 1 Konuşmacı Kesinleştirilecek
 
 **👤 Kadir** <br>
 - [ ] Siber Güvenlik repo için kaynaklar derlenecek
