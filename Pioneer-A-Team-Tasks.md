@@ -8,10 +8,11 @@
 
 **👤 Enes** <br>
 - [ ] Data Commit Mail Taslağı w/Serkan Alc
-- [ ] AI Conf. data standında neler olmalının listesi çıkarılacak
-- [ ] Awesome repo yapı finalize edilecek, extra kaynaklar eklenecek
+- [x] AI Conf. data standında neler olmalının listesi çıkarılacak
+- [x] Awesome repo yapı finalize edilecek, extra kaynaklar eklenecek
 - [ ] Awesome dokümanı neyi neden yapıldı şeklinde güncellenecek
-- [ ] Discord için kaynak paylaşımı yapılacak
+- [x] Discord için kaynak paylaşımı yapılacak
+- [ ] AI Conf. için workshop konuşmacıları ile iletişime geçilecek
 
 **👤 Taha[Perfectionist]** <br>
 - [ ] DMG Sticker için sosyal medya ve fiyatlandırma yapılacak 
