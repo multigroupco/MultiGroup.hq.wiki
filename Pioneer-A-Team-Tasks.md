@@ -1,4 +1,52 @@
 # DMG Pioneer 1 Team Tasks
+
+<details>
+<summary>📁 25 July - 2 October</summary>
+
+# 25 July - 2 October Weekly Tasks
+
+**👤 Serkan** <br>
+
+**👤 Enes** <br>
+- [ ] Data Commit Mail Taslağı finalize edilecek/Cuma
+- [ ] Data Commit dokümanında düzenleme yapılacak/Cuma
+- [ ] Awesome reposu için DS ve ML kırılımları yapılacak w/Data Ekibi
+- [ ] Paper listten 15 adet milestone makale awesome reposuna eklenecek
+
+**👤 Taha[Perfectionist]** <br>
+- [ ] 15 adet Roll Up Örneği bulunacak
+- [ ] MultiPedia için yeni 5 Kavram eklenecek
+- [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak
+- [ ] Awesome Repo için Paper List Bulunacak (Pazartesi)
+
+**👤 Levent** <br>
+
+**👤 Talha[Perfectionist]** <br>
+- [ ] Sticker sayfası için 3 aylık growth plan
+
+**👤 Behiye[Perfectionist]** <br>
+
+**👤 Aysun** <br>
+
+**👤 Gizem** <br>
+- [ ] Data Event'larına bakılcak.                                                                                                                                                       - [ ] iOS Etinliğini tanıtımı için araştırma yapılacak
+
+**👤 Kadir** <br>
+- [ ] Siber Güvenlik için kaynak toplanması
+- [ ] Kendi Medium makalemi yazmak
+- [ ] İnstagram post oluşturmak
+
+**👤 Zehra** <br>
+
+**👤 Semanur** <br>
+
+**👤 Naz** <br>
+
+
+</details>
+
+
+
 <details>
 <summary>📁 18 July - 25 July</summary>
 
