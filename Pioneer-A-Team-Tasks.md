@@ -29,7 +29,8 @@
 **👤 Aysun** <br>
 
 **👤 Gizem** <br>
-- [ ] Data Event'larına bakılcak.                                                                                                                                                     - [ ] iOS Etinliğini tanıtımı için araştırma yapılacak
+- [ ] Data Event'larına bakılcak.   
+                                                                                                                                                  - [ ] iOS Etinliğini tanıtımı için araştırma yapılacak
 
 **👤 Kadir** <br>
 - [ ] Siber Güvenlik için kaynak toplanması
