@@ -8,12 +8,14 @@
 **👤 Serkan** <br>
 
 **👤 Enes** <br>
+
 - [ ] Data Commit Mail Taslağı finalize edilecek/Cuma
 - [ ] Data Commit dokümanında düzenleme yapılacak/Cuma
 - [ ] Awesome reposu için DS ve ML kırılımları yapılacak w/Data Ekibi
 - [ ] Paper listten 15 adet milestone makale awesome reposuna eklenecek
 
 **👤 Taha[Perfectionist]** <br>
+
 - [ ] 15 adet Roll Up Örneği bulunacak
 - [ ] MultiPedia için yeni 5 Kavram eklenecek
 - [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak
@@ -22,17 +24,25 @@
 **👤 Levent** <br>
 
 **👤 Talha[Perfectionist]** <br>
+
 - [ ] Sticker sayfası için 3 aylık growth plan
 
 **👤 Behiye[Perfectionist]** <br>
 
+- [ ] Diversity için isim revizesi yapılacak.
+- [ ] Nest sayfası için hazırlanan dosya revize edilecek.
+- [ ] Diversity için makaleye başlanılacak.
+- [ ] Awesome reposu için kaynak araştırması yapı
+
 **👤 Aysun** <br>
 
 **👤 Gizem** <br>
+
 - [ ] Data Event'larına bakılcak
 - [ ] iOS Eventinin Tanıtımı için araştırma yapılacak  
                                                                                                              
 **👤 Kadir** <br>
+
 - [ ] Siber Güvenlik için kaynak toplanması
 - [ ] Medium Makalesi Yazmak
 - [ ] İnstagram post oluşturmak
