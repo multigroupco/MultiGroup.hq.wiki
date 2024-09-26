@@ -1,9 +1,9 @@
 # DMG Pioneer B Team Tasks
 
 <details>
-<summary>📁 * July - * July</summary>
+<summary>📁 30 July - 7 October</summary>
 
-# * July - * July Weekly Tasks
+# 30 July - 7 October Weekly Tasks
 
 
 </details>
