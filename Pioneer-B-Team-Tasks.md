@@ -5,5 +5,29 @@
 
 # 30 July - 7 October Weekly Tasks
 
+**👤 Esra** <br>
+
+**👤 Buket** <br>
+
+**👤 Mert** <br>
+
+**👤 Ege** <br>
+
+**👤 Sema** <br>
+
+**👤 Melih** <br>
+
+**👤 Özlem** <br>
+
+**👤 Engin** <br> 
+                                                                                                             
+**👤 Dilara** <br>
+
+**👤 Nilgün** <br>
+
+**👤 Sude** <br>
+
+**👤 Tuğçe** <br>
+
 
 </details>
