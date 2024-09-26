@@ -7,7 +7,7 @@
 
 **👤 Esra** <br>
 
--[ ]
+- [ ] Taslak
 
 **👤 Buket** <br>
 
