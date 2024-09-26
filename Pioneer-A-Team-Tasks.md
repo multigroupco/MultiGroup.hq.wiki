@@ -49,6 +49,10 @@
 
 **👤 Zehra** <br>
 
+- [ ] Developer Multigroup linkleri kontrol edilecek.
+- [ ] Diversity temalı bir makale içeriği yazılacak (Çarşamba son tarih) w/Behide
+- [ ] Diversity etkinliği için son başlık belirlenecek.
+
 **👤 Semanur** <br>
 
 **👤 Naz** <br>
