@@ -30,7 +30,8 @@
 
 **👤 Gizem** <br>
 - [ ] Data Event'larına bakılcak
-- [ ] iOS Eventinin Tanıtımı için araştırma yapılacak                                                                                                               
+- [ ] iOS Eventinin Tanıtımı için araştırma yapılacak  
+                                                                                                             
 **👤 Kadir** <br>
 - [ ] Siber Güvenlik için kaynak toplanması
 - [ ] Medium Makalesi Yazmak
