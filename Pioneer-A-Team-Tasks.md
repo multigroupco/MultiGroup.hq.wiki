@@ -7,6 +7,17 @@
 
 **👤 Serkan** <br>
 
+- [ ] Discord fotoğraf paylaşımları çıkılacak.
+- [ ] Görsel kalite düzenlemeleri yapılacak.
+- [ ] Etkinlik hakkında paylaşım oluşturulacak.
+- [ ] Konuşmacılara fotoğrafları iletilecek.
+- [ ] Fotoğraflar ve feedback formu için katılımcılara mail atılacak
+- [ ] WebFree Conference 24 etkinlik planı oluşturulacak.
+- [ ] Mobile Developer Summit için Sponsorluk iletişimleri kurulacak
+- [ ] DMG Finans kontrolleri tammalanacak
+- [ ] Merch sürecinin tamamlanması
+- [ ] Canlı yayın serilerinin kontrolleri yapılacak.
+
 **👤 Enes** <br>
 
 - [ ] Data Commit Mail Taslağı finalize edilecek/Cuma
@@ -25,7 +36,7 @@
 
 **👤 Talha[Perfectionist]** <br>
 
-- [ ] Sticker sayfası için 3 aylık growth plan
+- [ ] Sticker sayfası için 3 aylık growth plan hazırlanacak.
 
 **👤 Behiye[Perfectionist]** <br>
 
