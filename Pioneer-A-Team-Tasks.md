@@ -13,10 +13,25 @@
 - [ ] Konuşmacılara fotoğrafları iletilecek.
 - [ ] Fotoğraflar ve feedback formu için katılımcılara mail atılacak
 - [ ] WebFree Conference 24 etkinlik planı oluşturulacak.
+  - [ ] Mastersheet ve genel içerikler oluşturulacak.
+  - [ ] Webfree için ilk 10 konuşmacı önerisi oluşturulacak
+  - [ ] ilk 10 sponsor önerisi oluşturulacak
+  - [ ] Event Schedule planı oluşturulacak
 - [ ] Mobile Developer Summit için Sponsorluk iletişimleri kurulacak
-- [ ] DMG Finans kontrolleri tammalanacak
-- [ ] Merch sürecinin tamamlanması
+  - [ ] Hepsiburada ile iletişim
+  - [ ] Akbank ile iletişim
+  - [ ] Adaptvity ile iletişim
+- [ ] DMG Finans kontrolleri tammalanacak:
+  - [ ] DMG finans dosyaları oluşturulacak.
+  - [ ] Harcama kontrolleri yapılacak ve ödemeler tamamlanacak.
+  - [ ] SoftTech'e fatura bilgileri iletilecek
+- [ ] Merch sürecinin tamamlanması:
+  - [ ] Mobile Developer Summit yaka kartlarının tamamlanması.
+  - [ ] Ekip yıllık yaka kartlarının tamamlanması.
 - [ ] Canlı yayın serilerinin kontrolleri yapılacak.
+  - [ ] İk Serisi
+  - [ ] Diversity Serisi
+  - [ ] DataCommit
 
 **👤 Enes** <br>
 
