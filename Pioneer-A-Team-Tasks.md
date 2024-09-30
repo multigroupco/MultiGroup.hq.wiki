@@ -7,16 +7,16 @@
 
 **👤 Serkan** <br>
 
-- [ ] Discord fotoğraf paylaşımları çıkılacak.
-- [ ] Görsel kalite düzenlemeleri yapılacak.
-- [ ] Etkinlik hakkında paylaşım oluşturulacak.
-- [ ] Konuşmacılara fotoğrafları iletilecek.
+- [X] Discord fotoğraf paylaşımları çıkılacak.
+- [X] Görsel kalite düzenlemeleri yapılacak.
+- [X] Etkinlik hakkında paylaşım oluşturulacak.
+- [X] Konuşmacılara fotoğrafları iletilecek.
 - [ ] Fotoğraflar ve feedback formu için katılımcılara mail atılacak
 - [ ] WebFree Conference 24 etkinlik planı oluşturulacak.
-  - [ ] Mastersheet ve genel içerikler oluşturulacak.
+  - [X] Mastersheet ve genel içerikler oluşturulacak.
   - [ ] Webfree için ilk 10 konuşmacı önerisi oluşturulacak
-  - [ ] ilk 10 sponsor önerisi oluşturulacak
-  - [ ] Event Schedule planı oluşturulacak
+  - [X] ilk 10 sponsor önerisi oluşturulacak
+  - [X] Event Schedule planı oluşturulacak
 - [ ] Mobile Developer Summit için Sponsorluk iletişimleri kurulacak
   - [ ] Hepsiburada ile iletişim
   - [ ] Akbank ile iletişim
