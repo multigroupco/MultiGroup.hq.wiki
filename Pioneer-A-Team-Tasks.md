@@ -105,11 +105,11 @@
 - [ ] AI Conf. için workshop konuşmacıları ile iletişime geçilecek
 
 **👤 Taha[Perfectionist]** <br>
-- [ ] DMG Sticker için sosyal medya ve fiyatlandırma yapılacak 
-- [ ] MultiPedia için yeni Kavramlar eklenecek
-- [ ] Creative için hazırlanan ticketlar değerlendirilip tamamlanacak \\Serkan
-- [ ] MultiGroup ve Nest için Roll Up çalışması yapılacak
-- [ ] Awesome Repo için Paper List Bulunacak
+- [X] DMG Sticker için sosyal medya ve fiyatlandırma yapılacak 
+- [X] MultiPedia için yeni Kavramlar eklenecek
+- [X] Creative için hazırlanan ticketlar değerlendirilip tamamlanacak \\Serkan
+- [X] MultiGroup ve Nest için Roll Up çalışması yapılacak
+- [X] Awesome Repo için Paper List Bulunacak
 
 **👤 Levent** <br>
 
