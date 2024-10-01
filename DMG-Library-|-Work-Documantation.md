@@ -25,3 +25,5 @@
 ## 📨 Mail Template
 
 📌 [Pioneer Team Up Mail template](https://docs.google.com/document/d/1amEztVcWlRBmese_G-i7S9XMeHa9LSMS9AlqKNcrW78/edit?usp=sharing) | -**_Gizem Şahin - Associate Member_**
+📌 [Event Speaker Photo Sharing Mail](https://docs.google.com/document/d/1FTDwMRIhn8KWASU-aR-Meg2VRyCE-OWqOGPrpIjrcak/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_**
+
