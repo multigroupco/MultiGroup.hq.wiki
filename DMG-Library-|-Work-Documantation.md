@@ -1,6 +1,6 @@
 # DMG Team Library
 
-## ⚙️ Platform Structer Documantation
+## ⚙️ Platform Structure Documantation
 
 📌 [Discord Moderation Documantation](https://docs.google.com/document/d/1x0zbZdkNtby_YTTVT9Cw4T_RYq1UkEUhrIA8FT_-ah0/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [DMG Data Awesome Repo Documantation](https://docs.google.com/document/d/1T85LKqIoUOGYQD_JZxhtZINT9bS99x1ZDuhjfdshzGo/edit?usp=sharing) | -**_Enes Manan - Pioneer 1 Member_** <br>
