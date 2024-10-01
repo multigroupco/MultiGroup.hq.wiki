@@ -15,7 +15,7 @@
 
 ## 🌟 Content Planning Sheets
 
-📌 [Mozaic Career](https://docs.google.com/spreadsheets/d/1YxFcLmbu-LTW75IxARI4BL0ivPQ4LdU7Q0osJQjdtP0/edit?usp=sharing) | -**_Behiye Bedir & Zehra Tunçkol - Pioneer A Member_** <br>
+📌 [Mosaic Career](https://docs.google.com/spreadsheets/d/1YxFcLmbu-LTW75IxARI4BL0ivPQ4LdU7Q0osJQjdtP0/edit?usp=sharing) | -**_Behiye Bedir & Zehra Tunçkol - Pioneer A Member_** <br>
 
 
 
