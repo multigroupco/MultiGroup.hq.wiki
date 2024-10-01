@@ -15,7 +15,7 @@
 
 ## 🌟 Content Planning Sheets
 
-📌 [All Content Drive](https://drive.google.com/drive/folders/1oMSo3wHyX6lcjZyBaeqegoiCR1MVMurZ?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
+🏠 [All Content Drive](https://drive.google.com/drive/folders/1oMSo3wHyX6lcjZyBaeqegoiCR1MVMurZ?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [SohbetMuhabbet](https://docs.google.com/spreadsheets/d/1wEZltG_gQvw6ePULMbdH7GOQ0xdAMGhh1hY_z1-0yMM/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [Mosaic Career](https://docs.google.com/spreadsheets/d/1YxFcLmbu-LTW75IxARI4BL0ivPQ4LdU7Q0osJQjdtP0/edit?usp=sharing) | -**_Behiye Bedir & Zehra Tunçkol - Pioneer A Member_** <br>
 📌 [DataCommit](https://docs.google.com/spreadsheets/d/1guyH5tDv4uOjcIbTYNVooQD37Oq82BnRUGGothvbsAc/edit?usp=sharing) | -**_Enes Manan - Pioneer A Member_** <br>
