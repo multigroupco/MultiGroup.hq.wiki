@@ -46,6 +46,7 @@
 - [ ] MultiPedia için yeni 5 Kavram eklenecek
 - [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak
 - [ ] Awesome Repo için Paper List Bulunacak (Pazartesi)
+- [ ] Whatsapp Grupları incelenecek raporlanacak ve geliştirilebilir yanlarına değinilecek.
 
 **👤 Levent** <br>
 
