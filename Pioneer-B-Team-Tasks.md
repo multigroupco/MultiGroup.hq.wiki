@@ -17,10 +17,6 @@
 
 - [ ]  Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
 
-**👤 Ege** <br>
-
-- [ ]  Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
-
 **👤 Sema** <br>
 
 - [ ]  Kendine bir task verecek olsan bu task ne olurdu? Kendi ekip liderin olduğunu düşün ve kendine ilk taskini ver.
