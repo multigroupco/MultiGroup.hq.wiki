@@ -13,6 +13,10 @@
 📌 [Data Commit Documantation](https://docs.google.com/document/d/12r34bS_7uMohBaAVPFCFlOGslyYStAlUBth_Vc0zFzY/edit?usp=sharing) | -**_Enes Manan - Pioneer 1 Member_** <br>
 📌 [App Arch For Store Documantation](https://docs.google.com/document/d/1aUQiwnMV-QPH9me2APrCNns2TSTvv8nIJPhI1oA-x_g/edit?usp=sharing) | -**_Gizem But - Associate Member_** <br>
 
+## 🌟 Content Planning Sheets
+
+📌 [Mozaic Career](https://docs.google.com/spreadsheets/d/1YxFcLmbu-LTW75IxARI4BL0ivPQ4LdU7Q0osJQjdtP0/edit?usp=sharing) | -**_Behiye Bedir & Zehra Tunçkol - Pioneer A Member_** <br>
+
 
 
 ## 📚 Research Documantation
