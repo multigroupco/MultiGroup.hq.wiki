@@ -18,6 +18,10 @@ Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların det
 
 - **🔏 Creative Team**: Topluluğun içerisinde yapılan her noktada ayrıntıları yakalayıp bunları geliştiren ve hayran bırakan ekiptir.
 
+-**🎉 Entertainment Team**: Etkinlik sonrasında düzenlenecek After'ları ayarlayan ekiptir.
+
+-**🌐 Social Team**: Sosyal medya içeriklerimizi çıkaran ekiptir.
+
 ### Etkinliklerimiz 🎤
 
 - **📹 Android Contextra**: Mid-level ve senior Android geliştiricilere yönelik ileri düzey teknik içerik üreten bir YouTube serisidir.
