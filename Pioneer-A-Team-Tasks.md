@@ -66,7 +66,7 @@
 **👤 Gizem** <br>
 
 - [ ] Data Event'larına bakılcak
-- [ ] iOS Eventinin Tanıtımı için araştırma yapılacak  
+- [X] iOS Eventinin Tanıtımı için araştırma yapılacak  
                                                                                                              
 **👤 Kadir** <br>
 
