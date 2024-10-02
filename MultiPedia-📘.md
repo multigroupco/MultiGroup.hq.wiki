@@ -16,6 +16,8 @@ Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların det
 
 - **🎨 Culture Team**: Topluluğun kültürel vizyonunu koruyan ve üyeler arasında güçlü ilişkiler kurmayı hedefleyen ekiptir.
 
+- **🔏 Creative Team**: Topluluğun içerisinde yapılan her noktada ayrıntıları yakalayıp bunları geliştiren ve hayran bırakan ekiptir.
+
 ### Etkinliklerimiz 🎤
 
 - **📹 Android Contextra**: Mid-level ve senior Android geliştiricilere yönelik ileri düzey teknik içerik üreten bir YouTube serisidir.
@@ -36,7 +38,11 @@ Yazılım ve Developer MultiGroup ekosistemindeki terimlerin ve kavramların det
 
 - **⚖️ Diversity**: Developer MultiGroup’da çeşitliliği destekleyen bir yapıdır.
 
+- **🎫 Community Supporter**: Etkinliklerimizde Community Supporter bileti alarak hem Nest'e hem de etkinliğin iyileştirilmesine destek olan katılımcılar.
+
 ### Rollerimiz 🎯
+
+- **🌱 Pioneer**: Gerekli kriterleri sağlayan ve multifunctional bir eğitim sürecinden geçen üyelerden oluşur.
 
 - **🎓 Associate**: Pioneers sürecini tamamlamış veya sektör deneyimi olan üyelerden oluşur.
 
