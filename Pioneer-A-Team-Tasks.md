@@ -42,11 +42,11 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [ ] 15 adet Roll Up Örneği bulunacak
-- [ ] MultiPedia için yeni 5 Kavram eklenecek
-- [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak
-- [ ] Awesome Repo için Paper List Bulunacak (Pazartesi)
-- [ ] Whatsapp Grupları incelenecek raporlanacak ve geliştirilebilir yanlarına değinilecek.
+- [ ] 15 adet Roll Up Örneği bulunacak(Cuma)
+- [X] MultiPedia için yeni 5 Kavram eklenecek
+- [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak(Cuma)
+- [X] Awesome Repo için Paper List Bulunacak (Pazartesi)
+- [X] Whatsapp Grupları incelenecek raporlanacak ve geliştirilebilir yanlarına değinilecek.
 
 **👤 Levent** <br>
 
