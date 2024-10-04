@@ -1,6 +1,74 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  2 October - 9 October</summary>
+
+# 2 October - 9 October Weekly Tasks
+
+**👤 Serkan** <br>
+
+**👤 Enes** <br>
+
+- [ ] Data Commit için 3 konuşmacıya yazılacak
+- [ ] Awesome repo SQL kısmı için kaynak eklenecek w/Selin
+- [ ] Awesome reposu için alt kırılımlara unique linkler eklenecek w/Data Ekibi
+- [ ] Awesome repo dokümanına Paper list oluşturulacak ve 10 paper repoya pushlanacak
+- [ ] Kaggle Summit için fikirler listelenecek, konuşmacı listesi çıkartılacak
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] 15 adet Roll Up Örneği bulunacak(Cuma)
+- [X] MultiPedia için yeni 5 Kavram eklenecek
+- [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak(Cuma)
+- [X] Awesome Repo için Paper List Bulunacak (Pazartesi)
+- [X] Whatsapp Grupları incelenecek raporlanacak ve geliştirilebilir yanlarına değinilecek.
+
+**👤 Levent** <br>
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Sticker sayfası için 3 aylık growth plan hazırlanacak.
+
+**👤 Behiye[Perfectionist]** <br>
+
+- [ ] Diversity için isim revizesi yapılacak.
+- [ ] Nest sayfası için hazırlanan dosya revize edilecek.
+- [ ] Diversity için makaleye başlanılacak.
+- [ ] Awesome reposu için kaynak araştırması yapı
+
+**👤 Aysun** <br>
+
+- [ ] Hr Break için dosyanın düzenlenmesi
+
+**👤 Gizem** <br>
+
+- [ ] iOS Etkinliği İçin Son Düzenlemeler Yapılacak.
+- [ ] Pazar gününe kadar aktif topluluklar bulunacak.
+                                                                                                             
+**👤 Kadir** <br>
+
+- [ ] Siber Güvenlik için kaynak toplanması
+- [ ] Medium makalesi bitirilecek
+- [ ] Spotify listesini tamamlanacak
+
+**👤 Zehra** <br>
+
+- [ ] Developer Multigroup linkleri kontrol edilecek.
+- [ ] Diversity temalı bir makale içeriği yazılacak (Çarşamba son tarih) w/Behide
+- [ ] Diversity etkinliği için son başlık belirlenecek.
+
+**👤 Semanur** <br>
+
+- [ ] Kura çekmek için 50 soru hazırlanacak
+- [ ] 10-15 tane mülakat sorusu ve 35-40 tane teknik soru şeklinde olacak
+- [ ] Teknik anlamda kapsam (bunu serkanla konuşucam)
+
+**👤 Naz** <br>
+
+
+</details>
+
+<details>
 <summary>📁 25 July - 2 October</summary>
 
 # 25 July - 2 October Weekly Tasks
