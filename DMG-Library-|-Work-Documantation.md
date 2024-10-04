@@ -14,7 +14,7 @@
 📌 [App Arch For Store Documantation](https://docs.google.com/document/d/1aUQiwnMV-QPH9me2APrCNns2TSTvv8nIJPhI1oA-x_g/edit?usp=sharing) | -**_Gizem But - Associate Member_** <br>
 📌 [HR Break Documantation](https://docs.google.com/document/d/1Sc3MKIsjXwhiwKsJgZ7ZOwuoDyYMeAM8E3Yn3HmYGlY/edit?usp=sharing) | -**_Aysun Küççük - Pioneer A Member_** <br>
 
-## 🌟 Content Planning Sheets
+## 📎 Content Planning Sheets
 
 🏠 [All Content Drive](https://drive.google.com/drive/folders/1oMSo3wHyX6lcjZyBaeqegoiCR1MVMurZ?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [SohbetMuhabbet](https://docs.google.com/spreadsheets/d/1wEZltG_gQvw6ePULMbdH7GOQ0xdAMGhh1hY_z1-0yMM/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
