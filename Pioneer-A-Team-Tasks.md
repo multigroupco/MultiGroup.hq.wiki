@@ -17,6 +17,7 @@
 
 **👤 Taha[Perfectionist]** <br>
 
+- [ ] Github Düzenlenecek
 - [ ] 15 adet Roll Up Örneği bulunacak(Cuma)
 - [ ] Sponsorluk dosyası talep edilecek
 - [ ] Whatsapp Grupları düzenlenecek
