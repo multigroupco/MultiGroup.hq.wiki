@@ -18,10 +18,15 @@
 **👤 Taha[Perfectionist]** <br>
 
 - [ ] 15 adet Roll Up Örneği bulunacak(Cuma)
-- [X] MultiPedia için yeni 5 Kavram eklenecek
-- [ ] Creative için hazırlanan ticketlar değerlendirmeler üzerinden Meşale teması ile tekrar tasarlanacak(Cuma)
-- [X] Awesome Repo için Paper List Bulunacak (Pazartesi)
-- [X] Whatsapp Grupları incelenecek raporlanacak ve geliştirilebilir yanlarına değinilecek.
+- [ ] Sponsorluk dosyası talep edilecek
+- [ ] Whatsapp Grupları düzenlenecek
+- [ ] Whatsapp Gruplarına  aşağıdakiler eklenecek:
+  - [ ] Android Team ve iOS Team oluşturulacak
+  - [ ] Android ve iOS Connect grupları oluşturulacak
+  - [ ] Striders Team Communtiy account'u açılacak.
+  - [ ] açıklamaya her grup ile ilgili bilgilendirici eklenecek.
+- [ ] Araştırma Yapılacak(Corp.) .
+- [X] Araştırma Yapılacak(Doğ.).
 
 **👤 Levent** <br>
 
