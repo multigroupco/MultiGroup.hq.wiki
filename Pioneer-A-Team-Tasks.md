@@ -17,17 +17,19 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [ ] Github Düzenlenecek
-- [ ] 15 adet Roll Up Örneği bulunacak(Cuma)
-- [ ] Sponsorluk dosyası talep edilecek
-- [ ] Whatsapp Grupları düzenlenecek
+- [X] Github Düzenlenecek
+- [X] 15 adet Roll Up Örneği bulunacak(Cuma)
+- [X] Sponsorluk dosyası talep edilecek
+- [X] Whatsapp Grupları düzenlenecek
 - [ ] Whatsapp Gruplarına  aşağıdakiler eklenecek:
-  - [ ] Android Team ve iOS Team oluşturulacak
-  - [ ] Android ve iOS Connect grupları oluşturulacak
+  - [X] Android Team ve iOS Team oluşturulacak
+  - [X] Android ve iOS Connect grupları oluşturulacak
   - [ ] Striders Team Communtiy account'u açılacak.
-  - [ ] açıklamaya her grup ile ilgili bilgilendirici eklenecek.
-- [ ] Araştırma Yapılacak(Corp.) .
+  - [X] açıklamaya her grup ile ilgili bilgilendirici eklenecek.
+- [X] Araştırma Yapılacak(Corp.) .
 - [X] Araştırma Yapılacak(Doğ.).
+- [ ] İletişime Geçilecek (Mekan.)./Pazartesi
+- [ ] Fiyat Alınacak (Lokal İşletmeler Öncelikli)./Çarşamba
 
 **👤 Levent** <br>
 
@@ -59,9 +61,12 @@
 
 **👤 Zehra** <br>
 
-- [ ] Developer Multigroup linkleri kontrol edilecek.
-- [ ] Diversity temalı bir makale içeriği yazılacak (Çarşamba son tarih) w/Behide
-- [ ] Diversity etkinliği için son başlık belirlenecek.
+- [ ] DMG Team Library herkese erişimi olan dosyalar belirlenecek.
+- [ ] Diversity yayınında sorulacak sorular belirlenip güncellenecek.
+- [ ] Anıl Öztürk'ün içinde bulunduğu fotoğraflar kategorize edilecek.
+- [ ] Yazı Hakkında FeedBack Bekleniyor /Serkan
+- [ ] Güncellenmeyen linkler kontrol edilecek, revizesi için hatırlatma yapılacak.
+  - [ ] Discordda Mevcut (Belge olduğu için public'de paylaşılmamıştır.)
 
 **👤 Semanur** <br>
 
