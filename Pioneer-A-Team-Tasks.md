@@ -50,8 +50,8 @@
 
 **👤 Gizem** <br>
 
-- [ ] iOS Etkinliği İçin Son Düzenlemeler Yapılacak.
-- [ ] Pazar gününe kadar aktif topluluklar bulunacak.
+- [X] iOS Etkinliği İçin Son Düzenlemeler Yapılacak.
+- [X] Pazar gününe kadar aktif topluluklar bulunacak.
                                                                                                              
 **👤 Kadir** <br>
 
