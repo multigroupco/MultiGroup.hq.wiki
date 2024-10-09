@@ -21,15 +21,15 @@
 - [X] 15 adet Roll Up Örneği bulunacak(Cuma)
 - [X] Sponsorluk dosyası talep edilecek
 - [X] Whatsapp Grupları düzenlenecek
-- [ ] Whatsapp Gruplarına  aşağıdakiler eklenecek:
+- [X] Whatsapp Gruplarına  aşağıdakiler eklenecek:
   - [X] Android Team ve iOS Team oluşturulacak
   - [X] Android ve iOS Connect grupları oluşturulacak
-  - [ ] Striders Team Communtiy account'u açılacak.
   - [X] açıklamaya her grup ile ilgili bilgilendirici eklenecek.
 - [X] Araştırma Yapılacak(Corp.) .
 - [X] Araştırma Yapılacak(Doğ.).
 - [ ] İletişime Geçilecek (Mekan.)./Pazartesi
-- [ ] Fiyat Alınacak (Lokal İşletmeler Öncelikli)./Çarşamba
+- [X] Fiyat Alınacak (Lokal İşletmeler Öncelikli)./Çarşamba
+- [ ] 10 Şirket & Yetkili Bulunacak ; Hedefler Belirlenecek ()
 
 **👤 Levent** <br>
 
