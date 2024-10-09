@@ -9,11 +9,11 @@
 
 **👤 Enes** <br>
 
-- [ ] Data Commit için 3 konuşmacıya yazılacak
+- [x] Data Commit için 3 konuşmacıya yazılacak
 - [ ] Awesome repo SQL kısmı için kaynak eklenecek w/Selin
 - [ ] Awesome reposu için alt kırılımlara unique linkler eklenecek w/Data Ekibi
-- [ ] Awesome repo dokümanına Paper list oluşturulacak ve 10 paper repoya pushlanacak
-- [ ] Kaggle Summit için fikirler listelenecek, konuşmacı listesi çıkartılacak
+- [x] Awesome repo dokümanına Paper list oluşturulacak ve 10 paper repoya pushlanacak
+- [x] Kaggle Summit için fikirler listelenecek, konuşmacı listesi çıkartılacak
 
 **👤 Taha[Perfectionist]** <br>
 
@@ -114,10 +114,10 @@
 
 **👤 Enes** <br>
 
-- [ ] Data Commit Mail Taslağı finalize edilecek/Cuma
-- [ ] Data Commit dokümanında düzenleme yapılacak/Cuma
-- [ ] Awesome reposu için DS ve ML kırılımları yapılacak w/Data Ekibi
-- [ ] Paper listten 15 adet milestone makale awesome reposuna eklenecek
+- [x] Data Commit Mail Taslağı finalize edilecek/Cuma
+- [x] Data Commit dokümanında düzenleme yapılacak/Cuma
+- [x] Awesome reposu için DS ve ML kırılımları yapılacak w/Data Ekibi
+- [x] Paper listten 15 adet milestone makale awesome reposuna eklenecek
 
 **👤 Taha[Perfectionist]** <br>
 
@@ -176,12 +176,12 @@
 **👤 Serkan** <br>
 
 **👤 Enes** <br>
-- [ ] Data Commit Mail Taslağı w/Serkan Alc
+- [x] Data Commit Mail Taslağı w/Serkan Alc
 - [x] AI Conf. data standında neler olmalının listesi çıkarılacak
 - [x] Awesome repo yapı finalize edilecek, extra kaynaklar eklenecek
 - [ ] Awesome dokümanı neyi neden yapıldı şeklinde güncellenecek
 - [x] Discord için kaynak paylaşımı yapılacak
-- [ ] AI Conf. için workshop konuşmacıları ile iletişime geçilecek
+- [x] AI Conf. için workshop konuşmacıları ile iletişime geçilecek
 
 **👤 Taha[Perfectionist]** <br>
 - [X] DMG Sticker için sosyal medya ve fiyatlandırma yapılacak 
