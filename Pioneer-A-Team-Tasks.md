@@ -10,8 +10,8 @@
 **👤 Enes** <br>
 
 - [x] Data Commit için 3 konuşmacıya yazılacak
-- [ ] Awesome repo SQL kısmı için kaynak eklenecek w/Selin
-- [ ] Awesome reposu için alt kırılımlara unique linkler eklenecek w/Data Ekibi
+- [x] Awesome repo SQL kısmı için kaynak eklenecek w/Selin
+- [x] Awesome reposu için alt kırılımlara unique linkler eklenecek w/Data Ekibi
 - [x] Awesome repo dokümanına Paper list oluşturulacak ve 10 paper repoya pushlanacak
 - [x] Kaggle Summit için fikirler listelenecek, konuşmacı listesi çıkartılacak
 
