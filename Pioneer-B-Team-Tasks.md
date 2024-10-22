@@ -1,6 +1,79 @@
 # DMG Pioneer B Team Tasks
 
 <details>
+<summary>📁 17 October - 24 October</summary>
+
+# 17 October - 24 October Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+
+**👤 Buket** <br>
+
+- [ ]  Sosyal Medya:
+  - [ ]  Hikaye paylaşımı için hikaye içeriği tasarımı (kahve tadımı için de)
+  - [ ]  Reelsler için network aralarında konuklara sorulabilecek 5 soru düşünülecek
+  - [ ]  Mobile Developer Summit Etkinliği için Twitter’da yapılacak paylaşımlar için taslak oluşturulacak
+
+
+- [ ]  Siber Güvenlik Etkinliği
+  - [ ]  Daha önce yapılan siber güvenlik etkinlikleri incelenecek
+  - [ ]  Online Siber Güvenlik Etkinliği için içerik konsepti belirlenecek
+  - [ ]  5 Konuşmacı belirlenecek
+
+
+**👤 Mert** <br>
+
+- [ ]  
+
+**👤 Sema** <br>
+
+- [ ]  Zero to Store | iOS accelerator program için bir dosyayı inceleyip konu başlıkları olarak ios alanında ilerleyen birinin gözünden değerlendirme (Özellikle teknik konu başlıklarını)
+- [ ]  Mobile Developer Summit 24 için 2 reals oluşturma (birini tamamladım paylaştırdım zaten)
+- [ ]  Mobile Developer Summit 24 için bir katılımcı gözüyle olumlu olumsuz feedbackler oluşturma 
+- [ ]  Mobile Developer Summit 24 için sosyal medya paylaşım açısından inceleme ve bir feedback listesi oluşturma
+
+
+**👤 Melih** <br>
+
+- [ ]  .
+
+
+**👤 Özlem** <br>
+
+- [ ]   Video serisi ile ilgili dokumantasyon olusturulacak.
+- [ ]   Benzer 5 adet repo bulunup incelenecek
+- [ ]   Esra ile store’a uygulama cikarma uzerine konusulacak.
+
+**👤 Engin** <br> 
+
+- [ ]  Flutter için repo örneklerine bakılacak.
+- [ ]  Dökümantasyon alt başlıkları belirlenecek ve planlaması yapılacak.
+- [ ]  Workshop için araştırma yapılacak.
+                                                                                                
+**👤 Dilara** <br>
+
+- [ ]  Fine-tuning için kaynak araştırması yapmak.
+- [ ]  Başlangıç seviyesinde yapılabileceklerin araştırılması.
+- [ ]  Başlangıç seviyesi için uygun datasetlerin araştırılması.
+
+**👤 Nilgün** <br>
+
+- [ ]  
+
+**👤 Sude** <br>
+
+- [ ]  
+
+**👤 Tuğçe** <br>
+
+- [ ]  
+
+</details>
+
+<details>
 <summary>📁 10 October - 17 October</summary>
 
 # 10 October - 17 October Weekly Tasks
