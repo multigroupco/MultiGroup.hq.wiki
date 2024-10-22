@@ -11,7 +11,7 @@
 📌 [Android Contextra Documantation](https://docs.google.com/document/d/1eTQ73oI-k9T7q9nKgSjlyBbwz3CsBGVb/edit?usp=sharing&ouid=105732732235434501090&rtpof=true&sd=true) | -**_Levent Sürer - Pioneer 1 Member_** <br>
 📌 [Mosaic Career](https://docs.google.com/document/d/1TIn3iXtWOczsRDc6fb0lhTDoPsW_afHMkRJ_whzScmA/edit?usp=sharing) | -**_Behiye Bedir - Pioneer 1 Member_** <br>
 📌 [Data Commit Documantation](https://docs.google.com/document/d/12r34bS_7uMohBaAVPFCFlOGslyYStAlUBth_Vc0zFzY/edit?usp=sharing) | -**_Enes Manan - Pioneer 1 Member_** <br>
-📌 [App Arch For Store Documantation](https://docs.google.com/document/d/1aUQiwnMV-QPH9me2APrCNns2TSTvv8nIJPhI1oA-x_g/edit?usp=sharing) | -**_Gizem But - Associate Member_** <br>
+📌 [Zero to Store | iOS Accelerator Program](https://docs.google.com/document/d/1aUQiwnMV-QPH9me2APrCNns2TSTvv8nIJPhI1oA-x_g/edit?usp=sharing) | -**_Gizem But - Associate Member_** <br>
 📌 [HR Break Documantation](https://docs.google.com/document/d/1Sc3MKIsjXwhiwKsJgZ7ZOwuoDyYMeAM8E3Yn3HmYGlY/edit?usp=sharing) | -**_Aysun Küççük - Pioneer A Member_** <br>
 
 ## 📎 Content Planning Sheets
