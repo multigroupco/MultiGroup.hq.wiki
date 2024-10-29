@@ -40,7 +40,7 @@
 
 ## 🎯 Strider Papers
 
-📌 [Striders Pathway](https://docs.google.com/document/d/1S0-a2VaA_lyGvxITg01aW0o2-8m3ef3y-2yJiml9NnM/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
+🏠 [Striders Pathway](https://docs.google.com/document/d/1S0-a2VaA_lyGvxITg01aW0o2-8m3ef3y-2yJiml9NnM/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [Developer Summit 24 - Devnote](https://docs.google.com/document/d/1iKMRcxKiFRRSeu0ka5kTMBltuCIKBzdGAmOXdtwOalA/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 
 
