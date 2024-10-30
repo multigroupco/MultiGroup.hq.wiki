@@ -18,15 +18,32 @@
 
 **👤 Taha[Perfectionist]** <br>
 
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
+
 **👤 Esad** <br>
+
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
 
 **👤 Talha[Perfectionist]** <br>
 
+- [ ] Sosyal Medya Paylaşımlarının Onayını Almak /(Daily) 
+- [ ] Sosyal Medya Paylaşımlarını Yapmak/(Daily)
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak . 
+
 **👤 Aysun** <br>
 
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
+
 **👤 Gizem** <br>
-                                                                                                             
+
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
+- [ ] Zero to Store için eğitim serisi bakılacak.
+- [ ] Zero to Store ilk 2 hafta için proje ödevi bakılacak.
+                                            
 **👤 Kadir** <br>
+
+- [ ] Siber güvenlik alanında kaynak toplamaya devam
+- [ ] Siber güvenlik alanında satılabilecek ürün tasarımı/bulunması
 
 **👤 Zehra** <br>
 
@@ -37,8 +54,12 @@
 
 **👤 Semanur** <br>
 
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
+- [ ] 5 tane Mobile-Flutter 5 tane Web alanında konuşmacı araştırılacak
+
 **👤 Naz** <br>
 
+- [ ] Kendi Alanın ile ilgili pazarlanabilir Ürün/Hizmet bulmak .
 
 </details>
 
