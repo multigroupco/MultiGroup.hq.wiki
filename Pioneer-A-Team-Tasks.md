@@ -1,6 +1,162 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  23 October - 30 October</summary>
+
+# 23 October - 30 October Weekly Tasks
+
+**👤 Serkan** <br>
+
+**👤 Enes** <br>
+
+- [ ] Kaggle Summit için kapsamın geliştirilmesi w/Data Ekibi
+- [ ] Kasım'daki etkinlik için data tarafında ne yapılabilir
+- [ ] Data Commit için tasarımlar, 5 tane tanıtım videosu incele, ilk konuşmacının soruları ve toplantı tarihini ayarla w/Serkan Alc
+- [ ] Awesome Repo için eklenecek net içerik hedeflerini belirle w/Data Ekibi
+- [ ] Data tarafında MultiGroup'ta ne gibi bir ürün üretebiliriz, kapağa ne gibi şeyler çizilebilir
+- [ ] Yeni Datacıların tasklerini incele w/Serkan Alc
+
+**👤 Taha[Perfectionist]** <br>
+
+**👤 Esad** <br>
+
+**👤 Talha[Perfectionist]** <br>
+
+**👤 Aysun** <br>
+
+**👤 Gizem** <br>
+                                                                                                             
+**👤 Kadir** <br>
+
+**👤 Zehra** <br>
+
+- [ ] Pervesa için ikonik tasarım örnekleri bulunacak.
+- [ ] Denetim ekibinin süreçleri incelenecek, iyileştirme önerileri sunulacak.
+- [ ] Sosyal medya hesaplarımızdaki yazılar gözden geçirilecek,  iyileştirmeye açık alanlar belirlenecek.
+- [ ] Android ekibiyle entegrasyon sağlanacak.
+
+**👤 Semanur** <br>
+
+**👤 Naz** <br>
+
+
+</details>
+
+
+<details>
+<summary>📁  16 October - 23 October</summary>
+
+# 16 October - 23 October Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+
+**👤 Enes** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Levent** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Behiye[Perfectionist]** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Aysun** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Gizem** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+                                                                                                             
+**👤 Kadir** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Zehra** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Semanur** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+**👤 Naz** <br>
+
+- [ ] Weekly Meet Mobile Developer Summit Planlanması Yapıldı
+
+
+</details>
+
+<details>
+<summary>📁  9 October - 16 October</summary>
+
+# 9 October - 16 October Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+
+**👤 Enes** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Levent** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Behiye[Perfectionist]** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Aysun** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Gizem** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+                                                                                                             
+**👤 Kadir** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Zehra** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Semanur** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+**👤 Naz** <br>
+
+- [ ] Weekly Meet Etkinlik Planlanması Yapıldı
+
+</details>
+
+<details>
 <summary>📁  2 October - 9 October</summary>
 
 # 2 October - 9 October Weekly Tasks
