@@ -1,6 +1,55 @@
 # DMG Pioneer B Team Tasks
 
 <details>
+<summary>📁 24 October - 31 October</summary>
+
+# 17 October - 24 October Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] 
+
+**👤 Buket** <br>
+
+- [ ] Developer Summit için Reels videosu hızlandırılacak
+- [ ] Bir sonraki etkinlik için reels videosu planlanacak (maket uçak yapılacak)
+- [ ] 10 tane yazılım topluluğunun içerikleri, postları incelenecek
+- [ ] En sonki etkinliğimizde olan eksiklikler belirlenecek
+- [ ] Sosyal medya etkileşimi için story, post paylaşım içeriği düşünülecek
+- [ ] IOS toplantılarına katılınacak
+
+
+**👤 Mert** <br>
+
+- [ ]  mobile jr dev gereksinimi nedir? Bununla alakalı   Bir içerik  adı bul
+- [ ]  ⁠5 adet konuşmacı bul 
+- [ ]  bir dökümantasyon oluştur ve genel iskeleti oluştur
+
+**👤 Sema** <br>
+
+- [ ]  .
+
+**👤 Melih** <br>
+
+- [ ]  .
+
+
+**👤 Özlem** <br>
+
+- [ ]  .
+
+**👤 Engin** <br> 
+
+- [ ]  .
+                                                                                                
+**👤 Dilara** <br>
+
+- [ ]  .
+
+</details>
+
+
+<details>
 <summary>📁 17 October - 24 October</summary>
 
 # 17 October - 24 October Weekly Tasks
