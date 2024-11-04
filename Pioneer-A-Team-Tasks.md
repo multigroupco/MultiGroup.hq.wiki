@@ -1,6 +1,69 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  30 October - 6 November </summary>
+
+# 30 October - 6 November Weekly Tasks
+
+**👤 Serkan** <br>
+- [ ] MultiTech Summit için konuşmacılar ile iletişime geçilecek:
+  - [X] Zafer Ayan
+  - [ ] Necati Sözer
+- [ ] Alan ödeme süreci tamamlanacak
+- [ ] WebFree 24 için alan rezervasyon görüşmelerine başlanacak
+  - [ ] İPA Florya
+  - [ ] Habitat - Facebook İstasyon
+
+**👤 Enes** <br>
+
+
+**👤 Taha[Perfectionist]** <br>
+
+
+
+**👤 Esad** <br>
+
+
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Haftalık Sosyal medya planının oluşturulması.
+- [ ] Sosyal medya paylaşım metrik kontrollerinin yapılması.
+
+
+**👤 Aysun** <br>
+
+- [ ] Hr Break serisi için konuşmacı bakılacak ve döküman yazılacak. 
+
+**👤 Gizem** <br>
+- [ ] Zero to Store için eğitim serisi bakılacak
+- [ ] Zero to Store ilk 2 hafta için proje ödevi bakılacak.
+- [ ] iOS için ürün fikri bulmak.
+- [ ] Sayı tahmin etme oyununu yaz.
+- [ ] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
+                                            
+**👤 Kadir** <br>
+
+- [ ] Siber Güvenlik alanında kaynak toplanıyor (Detay Belirtilmemiş!!!)
+
+**👤 Zehra** <br>
+
+- [ ] Mosaic Career tarihinin revizesi daha önce yazılan konuşmacılara mail atılacak.
+- [ ] Speaker sheets düzenlenecek.
+
+
+**👤 Semanur** <br>
+
+- [ ] Web ve Mobile alanda konuşmacı araştırmaya devam edilecek
+- [ ] Sosyal medya için içerik fikri bakılmaya devam edilecek
+
+**👤 Naz** <br>
+
+
+</details>
+
+
+<details>
 <summary>📁  23 October - 30 October</summary>
 
 # 23 October - 30 October Weekly Tasks
