@@ -13,27 +13,31 @@
 - [ ] WebFree 24 için alan rezervasyon görüşmelerine başlanacak
   - [ ] İPA Florya
   - [ ] Habitat - Facebook İstasyon
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Enes** <br>
 
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Taha[Perfectionist]** <br>
 
-
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Esad** <br>
 
-
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Talha[Perfectionist]** <br>
 
 - [ ] Haftalık Sosyal medya planının oluşturulması.
 - [ ] Sosyal medya paylaşım metrik kontrollerinin yapılması.
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 
 **👤 Aysun** <br>
 
 - [ ] Hr Break serisi için konuşmacı bakılacak ve döküman yazılacak. 
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Gizem** <br>
 - [ ] Zero to Store için eğitim serisi bakılacak
@@ -41,24 +45,28 @@
 - [ ] iOS için ürün fikri bulmak.
 - [ ] Sayı tahmin etme oyununu yaz.
 - [ ] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
                                             
 **👤 Kadir** <br>
 
 - [ ] Siber Güvenlik alanında kaynak toplanıyor (Detay Belirtilmemiş!!!)
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Zehra** <br>
 
 - [ ] Mosaic Career tarihinin revizesi daha önce yazılan konuşmacılara mail atılacak.
 - [ ] Speaker sheets düzenlenecek.
-
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Semanur** <br>
 
 - [ ] Web ve Mobile alanda konuşmacı araştırmaya devam edilecek
 - [ ] Sosyal medya için içerik fikri bakılmaya devam edilecek
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Naz** <br>
 
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 </details>
 
