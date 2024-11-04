@@ -6,9 +6,12 @@
 📌 [DMG Data Awesome Repo Documantation](https://docs.google.com/document/d/1T85LKqIoUOGYQD_JZxhtZINT9bS99x1ZDuhjfdshzGo/edit?usp=sharing) | -**_Enes Manan - Pioneer 1 Member_** <br>
 📌 [DMG Whatsapp Community Documantation](https://docs.google.com/document/d/1iAbZK_BKrE3DfWy3sXxw3kzlGK2MW13OwhG4jpwRVlw/edit?usp=sharing) | -**_Taha Şen - Associate Member_** <br>
 
+## 🌟 Content After Documantation
+
+📌 [HR Break After Stream Notes](https://docs.google.com/document/d/1FlmtTVaU--WdmMI3qgCcnOeu-ceSlzMaDCoz1DClVd0/edit?usp=sharing) | -**_Aysun Küççük - Pioneer A Member_** <br>
 
 
-## 🌟 Content Series Documantation
+## 🌟 Content Planning Documantation
 
 📌 [Android Contextra Documantation](https://docs.google.com/document/d/1eTQ73oI-k9T7q9nKgSjlyBbwz3CsBGVb/edit?usp=sharing&ouid=105732732235434501090&rtpof=true&sd=true) | -**_Levent Sürer - Pioneer 1 Member_** <br>
 📌 [Mosaic Career](https://docs.google.com/document/d/1TIn3iXtWOczsRDc6fb0lhTDoPsW_afHMkRJ_whzScmA/edit?usp=sharing) | -**_Behiye Bedir - Pioneer 1 Member_** <br>
