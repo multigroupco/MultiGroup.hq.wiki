@@ -1,5 +1,58 @@
 # DMG Pioneer B Team Tasks
 
+
+<details>
+<summary>📁 31 October - 7 November </summary>
+
+# 31 October - 7 November  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Buket** <br>
+
+- [ ] Boğaziçi DataCamp Strider Papers doldurulacak
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Mert** <br>
+
+- [ ]  Jr you know etkinliği için dökümantasyon yaz(speaker section olarak düzelt)  
+- [ ]  5 adet konuşmacı adı belirle.
+- [ ]  Ekip yaka kartı tasarımları tamamlanacak
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Sema** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Melih** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Özlem** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Engin** <br> 
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+                                                                                    
+**👤 Dilara** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Furkan** <br>
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [ ] Summit katılanlar - bir sonraki etkinlikte ne görmek isterdin, en az 5 madde gibisinden
+- [ ] Summit katılmayanlar - sosyal medya tarafında eksik ne vardı
+- [ ] DMG için oluşturulacak event webpage için 10 event sayfası incelenecek
+  - [ ] Olumlu ve göze güzel gelen maddeler not edilecek
+  - [ ] Olumsuz ve kafa karıştırıcı noktalar not edilecek
+
+</details>
+
+
 <details>
 <summary>📁 24 October - 31 October</summary>
 
