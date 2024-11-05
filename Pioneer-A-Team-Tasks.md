@@ -45,7 +45,7 @@
 - [ ] iOS için ürün fikri bulmak.
 - [X] Sayı tahmin etme oyununu yaz.
 - [ ] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
-- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [X] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
                                             
 **👤 Kadir** <br>
 
