@@ -40,10 +40,10 @@
 - [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
 
 **👤 Gizem** <br>
-- [ ] Zero to Store için eğitim serisi bakılacak
-- [ ] Zero to Store ilk 2 hafta için proje ödevi bakılacak.
+- [X] Zero to Store için eğitim serisi bakılacak
+- [X] Zero to Store ilk 2 hafta için proje ödevi bakılacak.
 - [ ] iOS için ürün fikri bulmak.
-- [ ] Sayı tahmin etme oyununu yaz.
+- [X] Sayı tahmin etme oyununu yaz.
 - [ ] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
 - [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
                                             
