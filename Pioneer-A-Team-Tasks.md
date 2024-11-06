@@ -44,7 +44,7 @@
 - [X] Zero to Store ilk 2 hafta için proje ödevi bakılacak.
 - [ ] iOS için ürün fikri bulmak.
 - [X] Sayı tahmin etme oyununu yaz.
-- [ ] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
+- [X] AppStore’a yüklemek için ücretsiz versiyonunu araştır (Öğrenci lisansı!).
 - [X] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
                                             
 **👤 Kadir** <br>
