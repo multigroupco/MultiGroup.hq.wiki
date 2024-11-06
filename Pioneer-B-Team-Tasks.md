@@ -33,6 +33,10 @@
 **👤 Özlem** <br>
 
 - [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [ ] 5 algoritma sorusu cozulecek.
+- [ ] Atılan Mastersheet’ten 2 tane etkinlik seçilecek.
+- [ ] Android Zero to Store dokumani incelenecek. Fikirler not edilecek.
+
 
 **👤 Engin** <br> 
 
