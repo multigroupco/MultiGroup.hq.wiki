@@ -20,6 +20,10 @@
 **👤 Taha[Perfectionist]** <br>
 
 - [ ] Alan Talep Mail (İpa) (dönüş bekleniyor)
+- [ ] Girişim Serisi Araştırma
+  - [ ] 10 adet şirket bulunacak
+  - [ ] 10 adet konuşmacı bulunacak
+  - [ ] Analiz incelenecek ve derlenecek
 - [ ] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak
 - [ ] Networker iletişim kurulacak
   - [ ] Eyüp Çelik
@@ -56,19 +60,19 @@
 
 **👤 Zehra** <br>
 
-- [ ] Mosaic Career tarihinin revizesi daha önce yazılan konuşmacılara mail atılacak.
-- [ ] Speaker sheets düzenlenecek.
-- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [ ] .
 
 **👤 Semanur** <br>
 
-- [ ] Web ve Mobile alanda konuşmacı araştırmaya devam edilecek
-- [ ] Sosyal medya için içerik fikri bakılmaya devam edilecek
-- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [ ] Etkinlik Alanı için Tasarım fikirleri dokümantasyonu hazırlanacak
+- [ ] Pazar gününe kadar baskıya gidecek tasarımlar için çalışılacak
+- [ ] İlgimi çeken internet sitelerinin linkleri dokümantasyona eklenecek
+- [ ] web ve mobile alanında konuşmacı araştırılmaya devam edilecek
+
 
 **👤 Naz** <br>
 
-- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+- [ ] .
 
 </details>
 
