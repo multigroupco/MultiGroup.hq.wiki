@@ -2,6 +2,49 @@
 
 
 <details>
+<summary>📁 7 November - 14 November </summary>
+
+# 7 November - 14 November  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] .
+**👤 Mert** <br>
+
+- [ ]  .
+
+**👤 Sema** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+**👤 Engin** <br> 
+
+- [ ] .
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+- [ ] DMG için oluşturulacak event webpage için sayfalar incelenmeye ve toplanmaya devam edilecek.
+  - [ ] Olumlu ve göze güzel gelen maddeler not edilecek
+  - [ ] Olumsuz ve kafa karıştırıcı noktalar not edilecek
+
+</details>
+
+<details>
 <summary>📁 31 October - 7 November </summary>
 
 # 31 October - 7 November  Weekly Tasks
@@ -39,6 +82,9 @@
 
 
 **👤 Engin** <br> 
+DMG için oluşturulacak event webpage için sayfalar incelenmeye ve toplanmaya devam edilecek.
+Olumlu ve göze güzel gelen maddeler not edilecek
+Olumsuz ve kafa karıştırıcı noktalar not edilecek
 
 - [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
                                                                                     
