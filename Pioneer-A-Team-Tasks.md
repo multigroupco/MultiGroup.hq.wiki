@@ -1,6 +1,78 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  6 November - 13 November </summary>
+
+# 6 November - 13 November Weekly Tasks
+
+**👤 Serkan** <br>
+- [ ] .
+
+**👤 Enes** <br>
+
+- [ ] DataCommit: Alara Dirik tanışma toplantısı ve soru hazırlama
+- [ ] DataCommit: İkinci canlı yayının gerçekleştirilmesi
+- [ ] Awesome Repo: Commit kaynak implementasyonu ve 15 tane kaynağın repoya eklenmeis
+- [ ] KaggleSummit: 15 tane konuşmacının listeye eklenmesi
+- [ ] KaggleSummit: Kaggle official eventlerinde partner şirketlerden neler talep ediyor?
+
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] Alan Talep Mail (İpa) (dönüş bekleniyor)
+- [ ] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak
+- [ ] Networker iletişim kurulacak
+  - [ ] Eyüp Çelik
+
+
+**👤 Esad** <br>
+
+- [ ] .
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Haftalık Sosyal medya planının oluşturulması.
+- [ ] Sosyal medya paylaşım metrik kontrollerinin yapılması.
+
+**👤 Aysun** <br>
+
+- [ ] Hr Break için dökümantasyonu hazırlanacak.
+- [ ] Hr Break için Konuşmacılar ile iletişime geçilecek. 
+- [ ] Gizem’e dönüş yapılacak. (?)
+- [ ] Hr Break için Yan haklar sorusu çıkarılacak,
+- [ ] Hr Break  için Kommunity üzerinden katılımcılara mail yollanması için mail taslağı hazırlanacak. 
+- [ ] Hr Break Soru havuzu hazırlanılacak. 
+
+
+**👤 Gizem** <br>
+- [ ] .
+                                            
+**👤 Kadir** <br>
+
+- [ ] Girişim Seris Araştırma Süreci
+  - [ ] Benzer içeriklerin incelenmesi ve dökümante edilmesi
+  - [ ] İçeriklerin incelenmesi ve Swot Analizlerinin yapılıp dökümante edilmesi
+  - [ ] Bizi diğerlerinden ayıracak yönlerin belirlenip dökümante edilmesi
+
+**👤 Zehra** <br>
+
+- [ ] Mosaic Career tarihinin revizesi daha önce yazılan konuşmacılara mail atılacak.
+- [ ] Speaker sheets düzenlenecek.
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Semanur** <br>
+
+- [ ] Web ve Mobile alanda konuşmacı araştırmaya devam edilecek
+- [ ] Sosyal medya için içerik fikri bakılmaya devam edilecek
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+**👤 Naz** <br>
+
+- [ ] Mastersheet'den organizasyonunda sorumlu olunacak 2 etkinlik seçilecek && main ve submain şeklinde yazılacak
+
+</details>
+
+<details>
 <summary>📁  30 October - 6 November </summary>
 
 # 30 October - 6 November Weekly Tasks
