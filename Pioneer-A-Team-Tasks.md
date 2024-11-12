@@ -6,7 +6,9 @@
 # 6 November - 13 November Weekly Tasks
 
 **👤 Serkan** <br>
-- [ ] .
+- [ ] Aralık ayı etkinliği için Testinium ile görüşülecek
+- [ ] Pubinno sponsorluk süreci sürdürülecek
+
 
 **👤 Enes** <br>
 
@@ -60,7 +62,9 @@
 
 **👤 Zehra** <br>
 
-- [ ] .
+- [ ] WhatsApp Community Documentation düzenlenip, katılımı zorunlu olan (özellikle DMG Connect) gruplardaki eksik kişiler eklenecek. w/Taha
+- [ ] Jr to know için 5 giriş konusu belirlenecek. w/Mert 
+
 
 **👤 Semanur** <br>
 
