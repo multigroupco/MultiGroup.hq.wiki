@@ -31,7 +31,9 @@
 
 **👤 Özlem** <br>
 
-- [ ] .
+- [ ] Android Zero To Store icin ilk 2 haftanin odevi belirnecek.
+- [ ] 5 algoritma sorusu cozulecek.
+
 
 **👤 Engin** <br> 
 
