@@ -19,6 +19,7 @@
 - [ ]  Jr to know için 5 adet giriş konusu belirle ve detaylandır
 - [ ]  Bir proje seç ve swift ile projeyi oluştur.
 - [ ]  speaker section için 5 muhtemel konuşmacı seç.
+- [ ] Kommunity Konuşmacılar Eklenecek
 
 
 **👤 Sema** <br>
