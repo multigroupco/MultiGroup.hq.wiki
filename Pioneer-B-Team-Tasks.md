@@ -16,7 +16,10 @@
 
 **👤 Mert** <br>
 
-- [ ]  .
+- [ ]  Jr to know için 5 adet giriş konusu belirle ve detaylandır
+- [ ]  Bir proje seç ve swift ile projeyi oluştur.
+- [ ]  speaker section için 5 muhtemel konuşmacı seç.
+
 
 **👤 Sema** <br>
 
@@ -32,7 +35,11 @@
 
 **👤 Engin** <br> 
 
-- [ ] .
+- [ ] Gelecek hafta için Flutter kullanarak işe alım yapan şirketleri araştırılacak.
+- [ ] Şirketlere yeni girmiş Jr. Developerları araştırılacak.
+- [ ] İşe girmiş olan Jr. Developerların GitHub hesaplarını kontrol edilecek.
+- [ ] Yapmış olduğum dökümana önemli notlar eklenecek.
+
                                                                               
 **👤 Dilara** <br>
 
