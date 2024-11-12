@@ -49,6 +49,6 @@
 📌 [Developer Summit 24 - Devnote](https://docs.google.com/document/d/1iKMRcxKiFRRSeu0ka5kTMBltuCIKBzdGAmOXdtwOalA/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
 📌 [Siber Güvenlik Olay Müdahale Ve Analiz Eğitimi](https://docs.google.com/document/d/1iKMRcxKiFRRSeu0ka5kTMBltuCIKBzdGAmOXdtwOalA/edit?tab=t.y3iwtykv7j8u) | -**_Buket Akdemir - Pioneer B Member_** <br>
 📌 [Boğaziçi Datacamp'24](https://docs.google.com/document/d/1iKMRcxKiFRRSeu0ka5kTMBltuCIKBzdGAmOXdtwOalA/edit?tab=t.i9ryk4sbomj9) | -**_Buket Akdemir - Pioneer B Member_** <br>
-
+📌 [Devfest İstanbul 24](https://docs.google.com/document/d/1iKMRcxKiFRRSeu0ka5kTMBltuCIKBzdGAmOXdtwOalA/edit?tab=t.99dqjbdez6vm) | -**_Serkan Alc - Partner Manager_** <br>
 
 
