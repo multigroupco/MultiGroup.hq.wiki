@@ -21,11 +21,13 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [ ] Alan Talep Mail (İpa) (dönüş bekleniyor)
-- [ ] Girişim Serisi Araştırma
-  - [ ] 10 adet şirket bulunacak
-  - [ ] 10 adet konuşmacı bulunacak
-  - [ ] Analiz incelenecek ve derlenecek
+- [ ] Alan Talep Mail (İpa) (fiyat bekleniyor)
+- [X] Khas İletişim Kuruldu(İptal Alan Küçük Maks. 60 kişi networking yok)
+- [ ] MMO iletişim (İlgili Kişi Bulundu iletişime geçilecek  İpa olumsuz Bekleniyor)
+- [ ] MMO için geçmiş Data Event Metrikleri Hazırlanıp Dökümante edilecek.
+- [ ] Girişim Programı Araştırması Yapıldı.(Döküman Temize Düzenlenecek)
+- [ ] Girişim Programı İlgili Araştırma İş dağılımı sağlandı/w Kadir
+  - [ ] Meet Yapılıp Daha da detaylandırılacak
 - [ ] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak
 - [ ] Networker iletişim kurulacak
   - [ ] Eyüp Çelik
@@ -62,8 +64,8 @@
 
 **👤 Zehra** <br>
 
-- [ ] WhatsApp Community Documentation düzenlenip, katılımı zorunlu olan (özellikle DMG Connect) gruplardaki eksik kişiler eklenecek. w/Taha
-- [ ] Jr to know için 5 giriş konusu belirlenecek. w/Mert 
+- [X] WhatsApp Community Documentation düzenlenip, katılımı zorunlu olan (özellikle DMG Connect) gruplardaki eksik kişiler eklenecek. w/Taha
+- [X] Jr to know için 5 giriş konusu belirlenecek. w/Mert 
 
 
 **👤 Semanur** <br>
