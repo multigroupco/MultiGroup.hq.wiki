@@ -1,7 +1,7 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
-<summary>📁  6 November - 13 November </summary>
+<summary>📁  13 November - 20 November </summary>
 
 # 13 November - 20 November Weekly Tasks
 
