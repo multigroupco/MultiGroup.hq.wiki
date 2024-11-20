@@ -1,6 +1,73 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  13 November - 20 November </summary>
+# 13 November - 20 November Weekly Tasks
+
+**👤 Serkan** <br>
+- [ ] .
+
+**👤 Enes** <br>
+
+- [ ] DataCommit: 3. canlı yayının gerçekleştirilmesi
+- [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
+- [ ] DataCommit: Bir sonraki konuşmacının karar verilmesi ve davet edilmesi
+- [ ] Awesome Repo: Kaan Bıçakçı kaynak implementasyonu
+- [ ] Awesome Repo: Bilge Yücel kaynak implementasyonu
+- [ ] Awesome Repo: Alara Dirik kaynak implementasyonu
+- [ ] Awesome Repo: NLP tarafında 15 kaydağın repoya eklenmesi
+- [ ] Kaggle Summit: Kaggle masterlar ile etkinlik fikir toplantısı 
+
+
+**👤 Taha[Perfectionist]** <br>
+- [ ] MMO için geçmiş Data Event Metrikleri Hazırlanıp Dökümante edilecek.
+- [ ] Girişim Programı Araştırması Yapıldı.(Döküman Temize Düzenlenecek)
+- [ ] Girişim Programı İlgili Araştırma İş dağılımı sağlandı/w Kadir
+- [ ] Meet Yapılıp Daha da detaylandırılacak
+- [ ] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak/wEnes Cumartesi Deadline
+- [ ] Nisantaşı  ile İletişim kurulup toplantı ayarlanacak 
+- [ ] Aws Toplulugu baskani Zyad Abdelhafiz  Bağlantı eklenecek 
+  - [ ]   Mef iletişim kurulacak 
+- [ ] .MLSA Araştırma ve iletisişim  
+
+
+**👤 Esad** <br>
+
+- [ ] .
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] .
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+
+**👤 Gizem** <br>
+- [ ] .
+                                            
+**👤 Kadir** <br>
+
+- [ ] .
+
+**👤 Zehra** <br>
+
+- [ ] .
+
+
+**👤 Semanur** <br>
+
+- [ ] .
+
+
+**👤 Naz** <br>
+
+- [ ] .
+
+</details>
+
+<details>
 <summary>📁  6 November - 13 November </summary>
 
 # 6 November - 13 November Weekly Tasks
