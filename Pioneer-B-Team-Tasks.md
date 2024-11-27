@@ -1,5 +1,118 @@
 # DMG Pioneer B Team Tasks
 
+<details>
+<summary>📁 21 November - 28 November </summary>
+
+# 21 November - 28 November  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] Etkinlik için maket uçak yapılacak
+- [ ] Etkinlikte yapılacak soru-cevap videosu için zarfların içine konulacak sorular belirlenip zarflar hazırlanacak
+- [ ] Çekilecek olan eğlenceli reelsin hazır metni ve içeriği net olarak belirlenecek
+- [ ] Etkinlik sırasında yapılacak olan paylaşımlar için sosyal medya metinleri hazırlanacak
+- [ ] Roll-up tasarımları için toplantı yapılacak
+
+
+
+**👤 Mert** <br>
+
+- [ ]  Dökümantasyon düzenlemesini tamamla     
+- [ ] belirlenen giriş konuları bilal ve zehra ile konuşup netleşilecek
+- [ ] Antalya bazında etkinlik için olası mekanlar ile birlikte bir etkinlik düzenlenmesi sırasında eksikler belirlenecek.  
+- [ ] yılbaşı çekilişi dizaynı oluştur    
+
+
+**👤 Sema** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+
+**👤 Engin** <br> 
+
+- [ ] Flutter UI workshop serisi için örnek videolar incelenecek.
+Flutter ile proje yapılacak.
+
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+
+- [ ] u/day strider paper
+- [X] GoKonf Strider Paper
+- [ ] Strider Ekibi için tasarım/sticker tarzı şeyler düşünülecek
+- [ ] event websitesi için mart etkinliği (mobile developer conf.) baz alınarak örnek bir UI design çıkarılacak
+
+
+</details>
+
+<details>
+<summary>📁 14 November - 21 November </summary>
+
+# 14 November - 21 November  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] Android Zero To Store için ilk haftanın konuları çıkarılacak
+
+**👤 Buket** <br>
+
+- [X] Etkinlik için reels planlamaları yapılacak
+- [X] Etkinlik sırasında atılacak paylaşımlar konuşulacak
+- [X] Sosyal medya paylaşımları kısmı için sosyal medya kısmına destek olunacak
+
+
+**👤 Mert** <br>
+
+- [ ]  Dökümantasyon düzenlemesini tamamla     
+- [ ] belirlenen giriş konuları bilal ve zehra ile konuşup netleşilecek
+- [ ] antalya bazında etkinlik için olası mekanlar ile birlikte bir etkinlik düzenlenmesi sırasında eksikler belirlenecek.  
+- [ ] yılbaşı çekilişi dizaynı oluştur    
+
+
+**👤 Sema** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] Android Zero To Hero icin olusturulan ornekleri sorulastirip cozumleri ile birlikte Github’a yuklenecek.
+5 algoritma sorusu cozulecek.
+
+
+**👤 Engin** <br> 
+
+- [ ] Flutter UI workshop serisi için örnek videolar incelenecek.
+Flutter ile proje yapılacak.
+
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+- [ ] .
+
+</details>
+
 
 <details>
 <summary>📁 7 November - 14 November </summary>
