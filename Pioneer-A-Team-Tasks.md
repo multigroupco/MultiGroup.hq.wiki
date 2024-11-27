@@ -1,19 +1,19 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
-<summary>📁  13 November - 20 November </summary>
+<summary>📁  20 November - 27 November </summary>
 
-# 13 November - 20 November Weekly Tasks
+# 20 November - 27 November Weekly Tasks
 
 **👤 Serkan** <br>
-- [ ] .
+
+- [ ] Yıldız Teknik Mentorluk Kulübü ile partnerlik sürecinin başlatılması
+
 
 **👤 Enes** <br>
 
-- [ ] DataCommit: 3. canlı yayının gerçekleştirilmesi
 - [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
 - [ ] DataCommit: Bir sonraki konuşmacının karar verilmesi ve davet edilmesi
-- [ ] Awesome Repo: Kaan Bıçakçı kaynak implementasyonu
 - [ ] Awesome Repo: Bilge Yücel kaynak implementasyonu
 - [ ] Awesome Repo: Alara Dirik kaynak implementasyonu
 - [ ] Awesome Repo: NLP tarafında 15 kaydağın repoya eklenmesi
@@ -23,13 +23,83 @@
 **👤 Taha[Perfectionist]** <br>
 - [ ] MMO için geçmiş Data Event Metrikleri Hazırlanıp Dökümante edilecek.
 - [ ] Girişim Programı Araştırması Yapıldı.(Döküman Temize Düzenlenecek)
-- [ ] Girişim Programı İlgili Araştırma İş dağılımı sağlandı/w Kadir
-- [ ] Meet Yapılıp Daha da detaylandırılacak
-- [ ] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak/wEnes Cumartesi Deadline
-- [ ] Nisantaşı  ile İletişim kurulup toplantı ayarlanacak 
-- [ ] Aws Toplulugu baskani Zyad Abdelhafiz  Bağlantı eklenecek 
-  - [ ]   Mef iletişim kurulacak 
-- [ ] .MLSA Araştırma ve iletisişim  
+- [ ]   Mef iletişim kurulacak 
+- [ ] MLSA Araştırma ve iletisişim  
+  - [ ] MLSA Araştırma Yapılıp Dökümante edilecek.
+  - [ ] MLSA KOU İletişim Sağlanıp Meet Ayarlanacak.
+
+
+**👤 Esad** <br>
+
+- [ ] .
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] .
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+
+**👤 Gizem** <br>
+- [ ] .
+                                            
+**👤 Kadir** <br>
+
+- [ ] .
+
+**👤 Zehra** <br>
+
+- [ ] .
+
+
+**👤 Semanur** <br>
+
+- [ ] .
+
+
+**👤 Naz** <br>
+
+- [ ] .
+
+</details>
+
+<details>
+<summary>📁  13 November - 20 November </summary>
+
+# 13 November - 20 November Weekly Tasks
+
+**👤 Serkan** <br>
+- [X] DMG Partners Paper hazırlanacak
+- [X] MultiTech schedule’ının hazırlanması
+- [ ] Yıldız Teknik Mentorluk Kulübü ile partnerlik sürecinin başlatılması
+
+
+**👤 Enes** <br>
+
+- [X] DataCommit: 3. canlı yayının gerçekleştirilmesi
+- [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
+- [ ] DataCommit: Bir sonraki konuşmacının karar verilmesi ve davet edilmesi
+- [X] Awesome Repo: Kaan Bıçakçı kaynak implementasyonu
+- [ ] Awesome Repo: Bilge Yücel kaynak implementasyonu
+- [ ] Awesome Repo: Alara Dirik kaynak implementasyonu
+- [ ] Awesome Repo: NLP tarafında 15 kaydağın repoya eklenmesi
+- [ ] Kaggle Summit: Kaggle masterlar ile etkinlik fikir toplantısı 
+
+
+**👤 Taha[Perfectionist]** <br>
+- [ ] MMO için geçmiş Data Event Metrikleri Hazırlanıp Dökümante edilecek.
+- [ ] Girişim Programı Araştırması Yapıldı.(Döküman Temize Düzenlenecek)
+- [X] Girişim Programı İlgili Araştırma İş dağılımı sağlandı/w Kadir
+  - [X] Meet Yapılıp Daha da detaylandırılacak
+- [X] Awesome Repo NLP Blog kısmına 5 adet kaynak bulunacak/wEnes Cumartesi Deadline
+- [X] Nisantaşı  ile İletişim kurulup toplantı ayarlanacak 
+- [X] Aws Toplulugu baskani Zyad Abdelhafiz  Bağlantı eklenecek 
+- [ ]   Mef iletişim kurulacak 
+- [ ] MLSA Araştırma ve iletisişim  
+  - [ ] MLSA Araştırma Yapılıp Dökümante edilecek.
+  - [ ] MLSA KOU İletişim Sağlanıp Meet Ayarlanacak.
 
 
 **👤 Esad** <br>
