@@ -40,7 +40,8 @@
 
 📌 [Pioneer Team Up Mail template](https://docs.google.com/document/d/1amEztVcWlRBmese_G-i7S9XMeHa9LSMS9AlqKNcrW78/edit?usp=sharing) | -**_Gizem Şahin - Associate Member_** <br>
 📌 [Event Speaker Photo Sharing Mail](https://docs.google.com/document/d/1FTDwMRIhn8KWASU-aR-Meg2VRyCE-OWqOGPrpIjrcak/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
-📌 Event Follow-Up Email Template](https://docs.google.com/document/d/1j3Q9yUkK2n40tM7oz1FPcSWr72L7EPK-f42t-_Pg3eA/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
+📌 [Event Follow-Up Email Template](https://docs.google.com/document/d/1j3Q9yUkK2n40tM7oz1FPcSWr72L7EPK-f42t-_Pg3eA/edit?usp=sharing) | -**_Serkan Alc - Partner Manager_** <br>
+
 
 ## 🎯 Strider Papers
 
