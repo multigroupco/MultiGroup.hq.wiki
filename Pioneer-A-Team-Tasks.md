@@ -12,11 +12,11 @@
 
 **👤 Enes** <br>
 
-- [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
+- [ ] DataCommit: Eren Akbaba tanışma toplantısı ve soru hazırlama
 - [ ] DataCommit: Bir sonraki konuşmacının karar verilmesi ve davet edilmesi
 - [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
-- [ ] Awesome Repo: Şu repoyu bir nihayete erdirelim
-- [ ] Kaggle Summit: Event çerçevesinin tam oturtulması w/Data Team
+- [ ] Awesome Repo: Drive Açılacak
+- [ ] Kaggle Summit: Event çerçevesinin tam oturtulması(Tarih , gelcekler vb.) w/Data Team
 
 
 **👤 Taha[Perfectionist]** <br>
@@ -44,7 +44,8 @@
                                             
 **👤 Kadir** <br>
 
-- [ ] .
+- [ ] Social Media grubuna destek(uzaktan/manevi)
+- [ ] Taha’nın etkinlik fikrine yardım edilecek
 
 **👤 Zehra** <br>
 
