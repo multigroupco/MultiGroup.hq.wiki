@@ -1,5 +1,68 @@
 # DMG Pioneer 1 Team Tasks
 
+
+<details>
+<summary>📁  27 November - 04 December </summary>
+
+# 27 November - 04 December Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] .
+
+**👤 Enes** <br>
+
+- [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
+- [ ] DataCommit: Bir sonraki konuşmacının karar verilmesi ve davet edilmesi
+- [ ] DataCommit: Olgun Aydın tanışma toplantısı ve soru hazırlama
+- [ ] Awesome Repo: Şu repoyu bir nihayete erdirelim
+- [ ] Kaggle Summit: Event çerçevesinin tam oturtulması w/Data Team
+
+
+**👤 Taha[Perfectionist]** <br>
+
+- [X] MMO ile toplantı yapılacak.
+- [X] Mef Toplantı Yapılacak.
+- [X] MLSA Araştırma ve iletisişim  
+
+
+**👤 Esad** <br>
+
+- [ ] .
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] .
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+
+**👤 Gizem** <br>
+- [ ] .
+                                            
+**👤 Kadir** <br>
+
+- [ ] .
+
+**👤 Zehra** <br>
+
+- [ ] .
+
+
+**👤 Semanur** <br>
+
+- [ ] .
+
+
+**👤 Naz** <br>
+
+- [ ] .
+
+</details>
+
+
 <details>
 <summary>📁  20 November - 27 November </summary>
 
