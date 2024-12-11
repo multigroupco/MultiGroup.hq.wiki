@@ -21,14 +21,9 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [X] MMO ile toplantı yapılacak.
-- [X] Mef Toplantı Yapılacak.
-- [X] MLSA Araştırma ve iletisişim  
-
-
-**👤 Esad** <br>
-
-- [ ] .
+- [ ] DMG için gerekli Prosedürleri ve Belgeleri Döküman Haline Getirelecek
+- [ ] Belirtilen İşi yapan bir yetkili ile toplantı yapılıp yol haritası belirlenecek
+- [ ] Yeni üyeler eklenecek(Github & Task List)   
 
 **👤 Talha[Perfectionist]** <br>
 
@@ -38,9 +33,6 @@
 
 - [ ] .
 
-
-**👤 Gizem** <br>
-- [ ] .
                                             
 **👤 Kadir** <br>
 
@@ -51,15 +43,6 @@
 
 - [ ] .
 
-
-**👤 Semanur** <br>
-
-- [ ] .
-
-
-**👤 Naz** <br>
-
-- [ ] .
 
 </details>
 
