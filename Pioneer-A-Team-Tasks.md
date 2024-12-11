@@ -2,6 +2,96 @@
 
 
 <details>
+<summary>📁  04 December - 11 December </summary>
+
+# 04 December - 11 December Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] DevFree Conf Konuşmacıları ile iletişime geçilecek
+  - [ ] Müge Evren Bulut
+  - [ ] İrem Kömürcü
+  - [ ] Vedat Güneş 
+  - [ ] Akın Demir
+  - [ ] Ezgi Turalı
+  - [ ] Nusret Özatetş - Olumlu
+  - [ ] Yusuf Demirci Olumlu
+  - [ ] Necati Sözer
+- [ ] Speaker Ranking Criteria dokümanı hazırlanacak:
+  - [ ] Dokuman denetimi tamamlanacak
+  - [ ] Dokuman DMG kütüphanesine eklenecek
+- [ ] DMG All Speakers Dokümanının oluşturulması
+- [ ] DMG Partner Metrics Dokümanı oluşturulacak.
+- [ ] HR Break Stream ve Thumbnailini oluşturulması
+- [ ] Strider Brandingi oluşturulacak
+  - [ ] Sosyal Medyalar Açılacak
+  - [ ] Kapak Fotoğrafı tasarlanacak
+  - [ ] Logo Tasarlanacak
+- [ ] DevFree Conference hatırlatma maili kommunity katılımcılarına iletilecek
+- [ ] DMG 2025 sponsorluk dosya taslağı tamamlanacak
+- [ ] MoDe Conf alan ve tarih kesinleştirilecek  | 26 Nisan
+- [ ] DMG Finance planlama ve düzenlemeleri tamamlanacak - After Event Finance
+- [ ] DMG <>adesso eventi için Ayşegül ile iletişime geçilecek.
+- [ ] Post tasarımları tamamlanacak:
+  - [ ] Beyza İnce
+  - [ ] Emre Hızlı
+  - [ ] Akın Demir
+  - [ ] Uğur Şensoy
+  - [ ] Serkan Alc
+- [ ] Bursa eventi için branding tamamlanacak
+- [ ] Event ismi belirlenecek
+- [ ] Event tasarım teması belirlenecek
+- [ ] Event sayfası için veriler tamamlanacak
+- [ ] Mobile Developer Conference 25 SPonsorluk görüşmelerine başlanacak:
+  - [ ] MikroGroup
+  - [ ] Techcareer
+  - [ ] adesso
+  - [ ] Teknasyon
+- [ ] Event Social Media Content Dökümasyonu yenilenecek.
+
+
+**👤 Enes** <br>
+
+- [ ] DevFree Conf Konuşmacıları ile iletişime geçilecek
+  - [ ] Şeyma Sarıgil
+  - [ ] Sena Yakut
+  - [ ] Bilge Yücel
+- [ ] DataCommit 5. canlı yayının gerçekleştirilmesi
+- [ ] Olgun Aydın awesome repo kaynak implementasyonu
+- [ ] BBT İzmir ve Bakırçay YBS partnerlik toplantısı ayarlama
+- [ ] DMG Strider dokümanının İzmir Devfest bölümünü doldur
+
+
+**👤 Taha[Perfectionist]** <br>
+
+- [X] MMO ile toplantı yapılacak.
+- [X] Mef Toplantı Yapılacak.
+- [X] MLSA Araştırma ve iletisişim  
+
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] .
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+                                            
+**👤 Kadir** <br>
+
+- [ ] Social Media grubuna destek(uzaktan/manevi)
+- [ ] Taha’nın etkinlik fikrine yardım edilecek
+
+**👤 Zehra** <br>
+
+- [ ] .
+
+
+</details>
+
+
+<details>
 <summary>📁  27 November - 04 December </summary>
 
 # 27 November - 04 December Weekly Tasks
@@ -21,9 +111,10 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [ ] DMG için gerekli Prosedürleri ve Belgeleri Döküman Haline Getirelecek
-- [ ] Belirtilen İşi yapan bir yetkili ile toplantı yapılıp yol haritası belirlenecek
-- [ ] Yeni üyeler eklenecek(Github & Task List)   
+- [X] MMO ile toplantı yapılacak.
+- [X] Mef Toplantı Yapılacak.
+- [X] MLSA Araştırma ve iletisişim  
+
 
 **👤 Talha[Perfectionist]** <br>
 
