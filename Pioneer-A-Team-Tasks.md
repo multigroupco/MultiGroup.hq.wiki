@@ -64,14 +64,14 @@
 
 **👤 Taha[Perfectionist]** <br>
 
-- [X] MMO ile toplantı yapılacak.
-- [X] Mef Toplantı Yapılacak.
-- [X] MLSA Araştırma ve iletisişim  
+- [ ] DMG için gerekli Prosedürleri ve Belgeleri Döküman Haline Getirelecek
+- [ ] Belirtilen İşi yapan bir yetkili ile toplantı yapılıp yol haritası belirlenecek 
+- [ ] Yeni üyeler eklenecek(Github & Task List)
 
 
 **👤 Talha[Perfectionist]** <br>
 
-- [ ] .
+- [ ] Haftalık Metrik kontrol listesi hazırlanacak.
 
 **👤 Aysun** <br>
 
@@ -80,12 +80,13 @@
                                             
 **👤 Kadir** <br>
 
-- [ ] Social Media grubuna destek(uzaktan/manevi)
-- [ ] Taha’nın etkinlik fikrine yardım edilecek
+- [ ] Studio Masterpiece ile iletişime geçmeye çalıştım, geri dönüş bekliyorum
+- [ ] Yeni youtube serisi toplantımız ertelendi bu hafta için.
+
 
 **👤 Zehra** <br>
 
-- [ ] .
+- [X] Haftalık Sosyal Medya ve içerik kontrolleri yapılacak
 
 
 </details>
