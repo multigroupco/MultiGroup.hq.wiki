@@ -1,5 +1,70 @@
 # DMG Pioneer 1 Team Tasks
 
+<details>
+<summary>📁  11 December - 18 December </summary>
+
+# 11 December - 18 December Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] iOS ekibi için 2025 konuşmacı listesi hazırlanacak
+- [ ] DMG <>adesso eventi için Ayşegül ile iletişime geçilecek.
+- [ ] Post tasarımları tamamlanacak:
+- [ ] Beyza İnce
+- [ ] Emre Hızlı
+- [ ] Akın Demir
+- [ ] Uğur Şensoy
+- [ ] Ömer Karaca
+- [ ] Bursa eventi için branding tamamlanacak
+- [ ] Event ismi belirlenecek
+- [ ] Event tasarım teması belirlenecek
+- [ ] Event sayfası için veriler tamamlanacak
+- [ ] Event detayları partner şirkete iletilecek
+- [ ] Event Social Media Content Dökümasyonu yenilenecek.
+- [ ] DMG Partners Metrics Dokümanı oluşturulacak.
+
+**👤 Enes** <br>
+
+- [ ] BBT İzmir ve Bakırçay YBS partnerlik toplantısı ayarlama
+- [ ] DMG Strider dokümanının İzmir Devfest bölümünü doldur
+- [ ] Taner Sekmen soru hazırlama ve tanışma toplantısı
+- [ ] Commit için katılımcılara atılacak mail template in hazırlanması
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] Tech İstanbul ile iletişime geçilecek 
+- [ ] Mef Partnerlik son aşamaya geçilecek 
+- [ ] Data metrikleri iletilecek
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Haftalık her gün DevFree Conf icin post paylaşımı yapılacak
+- [ ] Yeni reels'lar paylaşılacak
+- [ ] Fuse Tea için sponsorluk olayı sorulacak
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+                                            
+**👤 Kadir** <br>
+
+- [ ] Etkinlikte kullanılacak itemlerin listesi hazırlanacak
+  - Pointer
+  - (Opsiyonel)Minik kablosuz mouse(uyumsuzluk vesaire durumları için)
+  - Dongle
+  - (Opsiyonel)[I block gözlük](Projeksiyon ışığı yüzünden göz hassaslığı çeken konuşmacılar olabilir)
+  - Tahta kalemi
+  - Yaka mikrofonu
+  - Kamera 
+
+
+**👤 Zehra** <br>
+
+- [ ] Haftalık Sosyal Medya ve içerik kontrolleri yapılacak
+
+
+</details>
 
 <details>
 <summary>📁  04 December - 11 December </summary>
