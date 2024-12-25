@@ -10,11 +10,18 @@
 
 **👤 Buket** <br>
 
-- [ ] .
+- [ ] Sponsorluk mail taslağı oluşturulacak
+- [ ] Speaker list doldurulacak
+- [ ] Etkinlik öncesi sosyal medya içerikleri planlanacak
+- [ ] Etkinlik sonrası sosyal medya içeriklerinin düzenlenmesi
 
 **👤 Mert** <br>
 
-- [ ]  .   
+- [ ]  efes pilsen sponsorluk için  dönüş yap
+- [ ] anex tour ve corendon alanya ile iletişim maillerini kontrol edip dönüş sağla(unutma önemli )
+- [ ] istanbul için pizza ve suşi için görüşme yap, -urfadaki çiğköfteci ile görüş(serkan ile görüştükten sonra)
+- [ ] IOS alanında min 5 konuşmacı bulunacak
+
 
 **👤 İrem** <br>
 
@@ -38,7 +45,12 @@
 
 **👤 Furkan** <br>
 
-- [ ] .
+- [ ] Geçmiş strider notları incelenecek ve dmg için yakın zamanda yapılabilecek 10 adım planlanacak.
+- [ ] HQ repo’su güncellenecek
+- [ ] GDGoC Üsküdar Yapay Zeka Etkinliği
+- [ ] Muhtemel sponsorlar ve konuşmacılarla konuşulacak
+  - [ ] strider paper
+
 
 **👤 Elif** <br>
 
