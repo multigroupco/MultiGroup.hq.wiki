@@ -1,6 +1,61 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁  18 December - 25 December </summary>
+
+# 18 December - 25 December Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] Event after matric post tamamlanacak
+- [ ] Ocak ayı event detaylarının belirlenmesi:
+  - [ ] Event adı belirlenmeli
+  - [ ] Event temasının belirlenmesi
+  - [ ] Event tasarımlarının tamamlanması
+  - [ ] Event bilet sayfası oluşturulmalı
+- [ ] Task list düzenlemesi yapılacak
+- [ ] Strider banner çalışması düzenlenecek
+- [ ] Etkinlik alan sponsoru ile son iletişim tamamlandı
+- [ ] Roll up Designlar tamamlanacak:
+  - [ ] Dış alan roll up tasarımı
+  - [ ] Sahne roll up tasarımı
+
+
+**👤 Enes** <br>
+
+- [ ] Taner sekmen kaynaklar repo implementasyonu
+- [ ] Eren Akbaba kaynaklar repo implementasyonu
+- [ ] Bakırçay YBS partnerlik toplantısı ayarlama
+
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] Tech İstanbul İletişime geçilecek
+- [ ] Resimler Derlenip Furkan’a iletilecek
+
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] Sosyal Medya Paylaşımları Yapılacak
+
+**👤 Aysun** <br>
+
+- [ ] Veli Bahçeci’nin soruları hazırlanacak.
+- [ ] Hr Break’in önceki oturumları dinlenilip, analiz edilecek. 
+
+                                            
+**👤 Kadir** <br>
+
+- [ ] Sponsor Araştırması Yapılacak
+
+**👤 Zehra** <br>
+
+- [ ] Sosyal Medya paylaşım kontolleri yapılacak.
+
+</details>
+
+
+<details>
 <summary>📁  11 December - 18 December </summary>
 
 # 11 December - 18 December Weekly Tasks
