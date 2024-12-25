@@ -58,11 +58,18 @@
 
 **👤 Buket** <br>
 
-- [ ] .
+- [ ] Sponsorluk planlaması yapılacak
+- [ ] IOS alanında 3 tane konuşmacı bulunacak
+- [ ] Social dokümanı oluşturulacak, içerik planlaması yapılacak
+- [ ] Yeni etkinlik için sosyal medyada paylaşılacak yazılar hazırlanacak
+- [ ] Nisan ayı için siber güvenlik alanında konuşmacı bulunacak 
+
 
 **👤 Mert** <br>
 
-- [ ]  .   
+- [ ]  efes pilsen sponsorluk için iletişim bilgilerini ve şartlarını öğren.
+- [ ] DevFree Conference Konuşmacıları kommunity’e eklenmeye başlanacak
+
 
 **👤 İrem** <br>
 
@@ -70,7 +77,9 @@
 
 **👤 Melih** <br>
 
-- [ ] .
+- [ ] Kaggle commit için konuşmacı araştırması
+- [ ] Data awesome için repo araştırması
+
 
 **👤 Özlem** <br>
 
@@ -86,11 +95,18 @@
 
 **👤 Furkan** <br>
 
-- [ ] .
+- [ ] Travler paper doldurulacak
+- [ ] Çekiliş sitesi bitirilecek
+- [ ] demo’da çıkan hatalar düzeltilecek
+  - [ ] döküman yazılacak
+
 
 **👤 Elif** <br>
 
-- [ ] .
+- [ ] 5 iş ilanı inceleme
+- [ ] IOS alanında min 5 konuşmacı bulunacak
+- [ ] Uludağ üniversitesi kulüpleri incelenecek 
+
 
 </details>
 
