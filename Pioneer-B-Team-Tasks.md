@@ -1,4 +1,175 @@
 # DMG Pioneer B Team Tasks
+<details>
+<summary>📁  19 December - 26 December </summary>
+
+#  19 December - 26 December  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] .
+
+**👤 Mert** <br>
+
+- [ ]  .   
+
+**👤 İrem** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+**👤 Engin** <br> 
+
+- [ ] .
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+
+- [ ] .
+
+</details>
+
+<details>
+<summary>📁  12 December - 19 December </summary>
+
+#  12 December - 19 December  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] .
+
+**👤 Mert** <br>
+
+- [ ]  .   
+
+**👤 İrem** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+**👤 Engin** <br> 
+
+- [ ] .
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+
+- [ ] .
+
+</details>
+
+<details>
+<summary>📁  5 December - 12 December </summary>
+
+#  5 December - 12 December  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] .
+
+**👤 Mert** <br>
+
+- [ ]  .   
+
+**👤 İrem** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+**👤 Engin** <br> 
+
+- [ ] .
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+
+- [ ] .
+
+</details>
+
+<details>
+<summary>📁  28 November - 5 November </summary>
+
+#  28 November - 5 November  Weekly Tasks
+
+**👤 Esra** <br>
+
+- [ ] .
+
+**👤 Buket** <br>
+
+- [ ] .
+
+**👤 Mert** <br>
+
+- [ ]  .   
+
+**👤 İrem** <br>
+
+- [ ] .
+
+**👤 Melih** <br>
+
+- [ ] .
+
+**👤 Özlem** <br>
+
+- [ ] .
+
+**👤 Engin** <br> 
+
+- [ ] .
+                                                                              
+**👤 Dilara** <br>
+
+- [ ] .
+
+**👤 Furkan** <br>
+
+- [ ] .
+
+</details>
 
 <details>
 <summary>📁 21 November - 28 November </summary>
