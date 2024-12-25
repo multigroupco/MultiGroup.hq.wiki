@@ -40,6 +40,11 @@
 
 - [ ] .
 
+**👤 Elif** <br>
+
+- [ ] .
+
+
 </details>
 
 <details>
@@ -83,6 +88,10 @@
 
 - [ ] .
 
+**👤 Elif** <br>
+
+- [ ] .
+
 </details>
 
 <details>
@@ -96,11 +105,21 @@
 
 **👤 Buket** <br>
 
-- [ ] .
+- [ ] Spotify wrapped reelsi yapılacak
+- [ ] Yeni etkinlik için tanıtım reelsi yapılacak
+- [ ] Yeni etkinlik için bilgilendirme maili taslağı oluşturulacak
+- [ ] Roll-up tasarımı yapılacak
+
 
 **👤 Mert** <br>
 
-- [ ]  .   
+- [ ]  efes pilsen sponsorluk için iletişim bilgilerini ve şartlarını öğren.
+- [ ] DevFree Conference Konuşmacıları kommunity’e eklenmeye başlanacak
+  - [ ] Beyza İnce 
+  - [ ] Emre Hızlı 
+  - [ ] Akın Demir 
+  - [ ] Uğur Şensoy 
+
 
 **👤 İrem** <br>
 
@@ -112,7 +131,7 @@
 
 **👤 Özlem** <br>
 
-- [ ] .
+- [ ] Android Zero To Hero icin 4 - 5 - 6 - 7.haftlar icin advance sorularini ekle. 
 
 **👤 Engin** <br> 
 
@@ -123,6 +142,15 @@
 - [ ] .
 
 **👤 Furkan** <br>
+
+- [ ] yılbaşı çekiliş sitesine başlanacak
+- [ ] bukete roll-up’lar için yardım edilecek
+- [ ] İTÜ ve AWS re: Invent etkinliklerine gidilecek
+- [ ] aws -> sena yakut ile tanışılacak
+- [ ] strider paper’lar yazılacak
+
+
+**👤 Elif** <br>
 
 - [ ] .
 
@@ -139,11 +167,19 @@
 
 **👤 Buket** <br>
 
-- [ ] .
+- [ ] Etkinlik için maket uçak yapılacak
+- [ ] Etkinlikte yapılacak soru-cevap videosu için zarfların içine konulacak sorular belirlenip zarflar hazırlanacak
+- [ ] Çekilecek olan eğlenceli reelsin hazır metni ve içeriği net olarak belirlenecek
+- [ ] Etkinlik sırasında yapılacak olan paylaşımlar için sosyal medya metinleri hazırlanacak
+- [ ] Roll-up tasarımları için toplantı yapılacak
+
 
 **👤 Mert** <br>
 
-- [ ]  .   
+- [ ]  kartal tarafındaki şirketlere ve üniversiteleri (grup ve klüplere) incele
+- [ ] yılbaşı çekilişi dizaynı oluştur
+- [ ] antalya bazında etkinlik için olası mekanlar ile birlikte bir etkinlik düzenlenmesi sırasında eksikler belirlenecek. 
+
 
 **👤 İrem** <br>
 
@@ -155,11 +191,13 @@
 
 **👤 Özlem** <br>
 
-- [ ] .
+- [ ] Android Zero To Hero icin 3.haftanin advance sorularini ekle. 
 
 **👤 Engin** <br> 
 
-- [ ] .
+- [ ] Flutter ile proje geliştir.
+- [ ] Konuk için soru bul.
+
                                                                               
 **👤 Dilara** <br>
 
@@ -167,7 +205,11 @@
 
 **👤 Furkan** <br>
 
-- [ ] .
+- [ ] u/day strider paper
+- [ ] GoKonf Strider Paper
+- [ ] Strider Ekibi için tasarım/sticker tarzı şeyler düşünülecek
+- [ ] event websitesi için mart etkinliği (mobile developer conf.) baz alınarak örnek bir UI design çıkarılacak
+
 
 </details>
 
