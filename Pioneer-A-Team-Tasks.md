@@ -1,5 +1,44 @@
 # DMG Pioneer 1 Team Tasks
 
+
+<details>
+<summary>📁  25 December - 01 January </summary>
+
+# 25 December - 01 January Weekly Tasks
+
+**👤 Serkan** <br>
+
+- [ ] Duyuru platformu hakkında aksiyon alınacak.
+- [ ] DMG ekip rotasyonu yapılacak
+
+
+**👤 Enes** <br>
+
+- [ ] .
+
+**👤 Taha[Perfectionist]** <br>
+
+- [ ] .
+
+**👤 Talha[Perfectionist]** <br>
+
+- [ ] . 
+
+**👤 Aysun** <br>
+
+- [ ] .
+
+                                            
+**👤 Kadir** <br>
+
+- [ ] .
+
+**👤 Zehra** <br>
+
+- [ ] .
+
+</details>
+
 <details>
 <summary>📁  18 December - 25 December </summary>
 
