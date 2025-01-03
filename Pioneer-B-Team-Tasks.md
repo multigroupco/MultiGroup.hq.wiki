@@ -1,4 +1,44 @@
 # DMG Pioneer B Team Tasks
+
+<details>
+<summary>📁 26 December - 02 January (Updated Team)</summary>
+
+# 26 December - 02 January Weekly Tasks
+
+**👤 Enes**<br>
+
+- [ ]&#x20;
+
+**👤 Taha**<br>
+
+- [ ]&#x20;
+
+**👤 Esra**<br>
+
+- [ ]&#x20;
+
+**👤 Mert**<br>
+
+- [ ]&#x20;
+
+**👤 Dilara**<br>
+
+- [ ]&#x20;
+
+**👤 Engin**<br>
+
+- [ ]&#x20;
+
+**👤 Kadir**<br>
+
+- [ ]&#x20;
+
+**👤 Aysun**<br>
+
+- [ ]&#x20;
+
+</details>
+
 <details>
 <summary>📁  19 December - 26 December </summary>
 
