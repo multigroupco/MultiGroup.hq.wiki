@@ -207,7 +207,22 @@
 
 **👤 Serkan**<br>
 
-- [ ]&#x20;
+- [ ] Duyuru platformu hakkında aksiyon alınacak.
+- [ ] iOS ekibi tasklerinin dağıtılması
+- [ ] Associate grubunun oluşturulması
+- [ ] DMG Connect duyuru kanalı oluşturulacak
+- [ ] Duyuru kanalı mimarisi oluşturulacak
+- [ ] Duyuru kanalı tasarımları oluşturulacak
+- [ ] Duyuru için hazır hale getirilecek
+- [ ] 2025 ilk etkinlik planlaması:
+  - [ ] Partner şirket ile görüşmeler tamamlanacak.
+  - [ ] Event ismi belirlenmesi : Mobile Developer Meet Up
+  - [ ] Konuşmacı adaylarının belirlenmesi
+  - [ ] Event temasının belirlenmesi
+  - [ ] Event sayfası oluşturulacak
+- [ ] Ekip başvuru havuzu tamamlanacak
+- [ ] Android First Step Bootcamp içeriği oluşturulup paylaşılacak
+- [ ] Ekip Feedbackleri Geçilecek
 
 **👤 Talha**<br>
 
@@ -219,15 +234,30 @@
 
 **👤 Furkan**<br>
 
-- [ ]&#x20;
+- [ ] strider mail list template oluşturulacak
+- [ ] neler yazabiliriz - başlıklar
+- [ ] strider iletişimi için hangisi daha uygun - telegram / wp vb.
+- [ ] istediğimiz özellikler göz önünde bulundurulduğunda free, private ve yönetilebilir olması açısından telegramdan daha mantıklı bir opsiyon göremedim
+- [ ] strider için fotoğraf düzeni - kaydırmalı her eventte çekilecek fotolar listesi - vogue kataloğu gibi
+
 
 **👤 Elif**<br>
 
-- [ ]&#x20;
+- [ ] bootcamp içerik planlaması düşünülecek 
+  - [ ] ⁠⁠içerik ve kapsam dökümantasyonu hazırlanacak
+- [ ] Partner gruplar ile iletişim
+  - [ ] ⁠iletişim metni oluşturulacak
+  - [ ] ⁠⁠iletişime geçilecek
+  - [ ] toplantı
+
+
 
 **👤 İrem**<br>
 
-- [ ]&#x20;
+- [ ] Baskı işlemleri ile ilgili çalışma yapılması
+- [ ] Web site için çalışmaya katılmak
+  - [ ] Multigroup ‘ un sitesi içinde notları tut. Fikir araştırmasına devam et. 
+
 
 **👤 Emirhan**<br>
 
@@ -240,6 +270,7 @@
 **👤 Buket**<br>
 
 - [ ]&#x20;
+
 </details>
 
 <details>
