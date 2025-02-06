@@ -1,6 +1,175 @@
 # DMG Pioneer 1 Team Tasks
 
 <details>
+<summary>📁 22 January - 29 January  </summary>
+
+# 22 January - 29 January Weekly Tasks
+
+**👤 Serkan**<br>
+
+- [ ]&#x20;
+
+**👤 Talha**<br>
+
+- [ ]&#x20;
+
+**👤 Zehra**<br>
+
+- [ ]&#x20;
+
+**👤 Furkan**<br>
+
+- [ ]&#x20;
+
+**👤 Elif**<br>
+
+- [ ]&#x20;
+
+**👤 İrem**<br>
+
+- [ ]&#x20;
+
+**👤 Emirhan**<br>
+
+- [ ]&#x20;
+
+**👤 Özlem**<br>
+
+- [ ]&#x20;
+
+**👤 Buket**<br>
+
+- [ ]&#x20;
+</details>
+
+
+<details>
+<summary>📁 15 January - 22 January  </summary>
+
+# 15 January - 22 January Weekly Tasks
+
+**👤 Serkan**<br>
+
+- [ ]&#x20;
+
+**👤 Talha**<br>
+
+- [ ]&#x20;
+
+**👤 Zehra**<br>
+
+- [ ]&#x20;
+
+**👤 Furkan**<br>
+
+- [ ]&#x20;
+
+**👤 Elif**<br>
+
+- [ ]&#x20;
+
+**👤 İrem**<br>
+
+- [ ]&#x20;
+
+**👤 Emirhan**<br>
+
+- [ ]&#x20;
+
+**👤 Özlem**<br>
+
+- [ ]&#x20;
+
+**👤 Buket**<br>
+
+- [ ]&#x20;
+</details>
+
+<details>
+<summary>📁 08 January - 15 January  </summary>
+
+# 08 January - 15 January Weekly Tasks
+
+**👤 Serkan**<br>
+
+- [ ]&#x20;
+
+**👤 Talha**<br>
+
+- [ ]&#x20;
+
+**👤 Zehra**<br>
+
+- [ ]&#x20;
+
+**👤 Furkan**<br>
+
+- [ ]&#x20;
+
+**👤 Elif**<br>
+
+- [ ]&#x20;
+
+**👤 İrem**<br>
+
+- [ ]&#x20;
+
+**👤 Emirhan**<br>
+
+- [ ]&#x20;
+
+**👤 Özlem**<br>
+
+- [ ]&#x20;
+
+**👤 Buket**<br>
+
+- [ ]&#x20;
+</details>
+
+<details>
+<summary>📁 01 January - 08 January  </summary>
+
+# 01 January - 08 January Weekly Tasks
+
+**👤 Serkan**<br>
+
+- [ ]&#x20;
+
+**👤 Talha**<br>
+
+- [ ]&#x20;
+
+**👤 Zehra**<br>
+
+- [ ]&#x20;
+
+**👤 Furkan**<br>
+
+- [ ]&#x20;
+
+**👤 Elif**<br>
+
+- [ ]&#x20;
+
+**👤 İrem**<br>
+
+- [ ]&#x20;
+
+**👤 Emirhan**<br>
+
+- [ ]&#x20;
+
+**👤 Özlem**<br>
+
+- [ ]&#x20;
+
+**👤 Buket**<br>
+
+- [ ]&#x20;
+</details>
+
+<details>
 <summary>📁 25 December - 01 January (Updated Team) </summary>
 
 # 25 December - 01 January Weekly Tasks
