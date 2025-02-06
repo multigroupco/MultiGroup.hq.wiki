@@ -280,7 +280,17 @@
 
 **👤 Serkan**<br>
 
-- [ ]&#x20;
+- [ ] Strider toplantı günleri belirlenecek
+- [ ] Duyuru platformu hakkında aksiyon alınacak.
+- [ ] iOS ekibi tasklerinin dağıtılması
+- [ ] Associate grubunun oluşturulması
+- [ ] 2025 ilk etkinlik planlaması:
+  - [ ] Partner şirket ile görüşmeler tamamlanacak.
+  - [ ] Event ismi belirlenmesi : Mobile Developer Meet Up
+  - [ ] Konuşmacı adaylarının belirlenmesi
+  - [ ] Event temasının belirlenmesi
+- [ ] Ekip başvuru havuzu tamamlanacak
+
 
 **👤 Talha**<br>
 
@@ -312,7 +322,22 @@
 
 **👤 Buket**<br>
 
-- [ ]&#x20;
+- [ ] Strider Papers doldurulacak
+- [ ] Striders Pathway düzenlenecek
+- [ ] Sosyal medya içerikleri düşünülecek 
+- [ ] Sosyal medya etkileşimlerini artırmak için planlar yapılacak
+- [ ] Video editleri için DaVinci Resolve programı öğrenilmeye devam edilecek
+- [ ] Reels içerikleri stoklanabilmesi için ekipçe buluşma planı yapılacak
+- [ ] İnsanlara e-kitap, poadcast gibi ücretsiz neler sunulabileceği düşülecek
+- [ ] Attığımız içeriklerin hangi zaman dilimlerinde ne kadar etkileşim aldığının istatistikleri gözlemlenecek ve bir sonraki paylaşım zaman dilimlerini daha iyi belirlemek için  not alınacak
+- [ ] Güncel akımlar, sesler, farklı yazılım içerikleri not alınacak
+- [ ] DMG’ye uyarlanabilir içeriklerin instagram üzerinde koleksiyon yapılması ve herkesle paylaşılması
+- [ ] Etkinlik duyurularının, etkinlik zamanı gelen kişilerin sorularına daha hızlı yanıt verebilmek, paylaşımlarımızın etkileşimlerini artırabilmek, yapacağımız etkinliklere daha hızlı katılımcı çekmek ve katılımcılarla” küçük oyunlar”, “sence hangi yazılım dilisin?” gibi eğlenceli - [ ] anket soruları vs. gibi şeylerle etkileşimde kalmak amacıyla instagram kanalı oluşturulması fikri sunulacak
+- [ ] Etkinlik öncesinde etkinlik geri sayımı-hatırlatıcısı oluşturma fikri konuşulacak
+- [ ] Kadirin hazırladığı sosyal medya dokümanı sosyal medya ekibiyle konuşulacak ve düzenlenecek
+- [ ] Bileklik baskı işi konuşulacak
+
+
 </details>
 
 <details>
@@ -322,7 +347,7 @@
 
 **👤 Serkan**<br>
 
-- [ ]&#x20;
+- [ ] Ekip Rotasyonu Yapılacak
 
 **👤 Talha**<br>
 
