@@ -7,27 +7,67 @@
 
 **👤 Serkan**<br>
 
-- [ ]&#x20;
+- [ ] Mobile Developer Summit 25 konuşmacıları ile son iletişim
+  - [ ] Halil özcan
+- [ ] adesso ile netleştirilecek konular üzerine toplantı yapılacak
+  - [ ] Catering içeriği öğrenilmesi
+  - [ ] Gelecek Network Alan konuşmacıları hakkında bilgi
+- [ ] Android toplantı günü/saati belirlenecek
+  - [ ] Platform düzeni sağlanacak
+  - [ ] Whatsapp community düzenlenecek
+  - [ ] Whatsapp community dökümanı düzenlenecek
+- [ ] Drive Yapısı düzenlenecek.
+- [ ] Android bootcamp planlama süreci tamamlanacak (1. Hafta / 3 Hafta):
+  - [ ] Kick off(Başlangıç tarihi belirlenecek) : 3 Mart Pazartesi
+  - [ ] Paylaşım tarihi belirlenecek : 3 Şubat Pazartesi
+  - [ ] Event paylaşım platformu belirlenecek.
+  - [ ] Event tasarım teması hazırlanacak.
 
-**👤 Talha**<br>
+**👤 Enes**<br>
 
-- [ ]&#x20;
+- [ ] Awesome Data Reposunu görücüye çıkarmak
 
 **👤 Zehra**<br>
 
-- [ ]&#x20;
+- [ ] Mobil için en az 5 şirket bulunacak.
 
 **👤 Furkan**<br>
 
-- [ ]&#x20;
+- [ ] mobile developer conf için potansiyel konuşmacı araştırması - 27 ocağa kadar
+- [ ] web eventi hakkında düşünülecek - potansiyel konuşmacılar değerlendirilecek
+- [ ] event sitesinin yapımına başlanacak
+- [ ] Aday rehberi dosyasının revize edilmesi / w  İrem
+
 
 **👤 Elif**<br>
 
-- [ ]&#x20;
+- [ ] Çanakkale etkinlik alanı görüşülmesi 
+- [ ] Partner toplantıları 
+- [ ] ios bootcamp son detayların oluşturulması 
+- [ ] potansiyel konuşmacı araştırılması
+
 
 **👤 İrem**<br>
 
-- [ ]&#x20;
+- [ ] Whatsaap grubu güncellemelerine destek oldum.w/ Serkan 
+- [ ] Süreç iyileştirmede aday rehberi oluşturma. 
+- [ ] Yeni başlayan kişilerin onboarding sürecin kayıt alma + toplantı için konu başlıklarına destek olmak. / Serkan 
+- [ ] Web eventi hakkında düşünülecek - potansiyel konuşmacılar değerlendirilecek / Burada direkt konuşmacılarla iletişime geçmekte istiyorum. 
+- [ ] Onboarding sürecinin revize edilmesi / w Serkan + Furkan 
+- [ ] Aday rehberi dosyasının  revize edilmesi / w  Furkan 
+- [ ] El kitapçığı sürecinin revize edilmesi / w Serkan + Furkan 
+- [ ] Onboarding gelişim odaklı feedbackler için yeni süreçler için toplanmak. / w Serkan 
+- [ ] Bu doğrultuda github’ u da güncellemek gerekecek. / with Serkan
+- [ ] Off -boarding sürecide dahil edelim ? / El kitapçığına ‘ da ekleyebilirim. 
+- [ ] HR tarafı için yeni fikirler üzerinde toplantı yapacağız.  
+- [ ] İstediğimiz program için konuşmacı araştıracağız. / 5 tane - Youtube + Instagram short video ‘ a okeyleştik. 
+- [ ] Doğru bilinen yanlışlar gibi bir video seriside olabilr. Bunun için içerik düşünmek gerek. 
+- [ ] Takipçilerin HR ‘ dan istek ve beklentileri neler ? Bir anket çalışacağız. / Aysun 
+- [ ] Workshop konusunda okeyiz ama CV atölyesi harici ne yapabiliriz düşüneceğiz. / Aysun 
+  - [ ] Workshop için sosyal medyada bir içerik oluşturup katılanlardan seçeceğimiz bir şey olsun diye düşündük. 
+  - [ ] Program konu başlıkları üzerine çalışacağız. 
+  - [ ] İş hayatında psikolojinin önemi tarzı video içerikleri için konu başlığı ve format çalışacağım.
+  - [ ] Video içerikleri için planlama ve konu başlığı üzerine çalışacağım. 
 
 **👤 Emirhan**<br>
 
