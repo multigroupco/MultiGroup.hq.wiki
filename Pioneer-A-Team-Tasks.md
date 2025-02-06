@@ -90,7 +90,30 @@
 
 **👤 Serkan**<br>
 
-- [ ]&#x20;
+- [ ] Mobile Developer Conference etkinlik planlaması
+- [ ] Etkinlik ekibi haftalık toplantılar planlanacak
+- [ ] Etkinlik duyuru sayfası materyalleri tamamlanacak
+- [ ] Sponsor iletişimleri başlanacak
+  - [ ] Techcareer
+  - [ ] Adesso
+  - [ ] Siliconmade
+- [ ] Android Task list düzenlenip ekibe dağıtılacak
+- [ ] Mobile event meeting tarih ve saat belirlenecek
+- [ ] BuymeCoffee sayfası düzenlenip geliştirilecek
+- [ ] Sohbet Muhabbet Serisi Tekrar Oluşturulacak:
+- [ ] İlk 4 konuşmacı belirlenecek (Kasım Adalan, Zafer Ayan, )
+- [ ] Planlama dökümasyonu oluşturulacak
+- [ ] Android Team Weekly Task:
+ - [ ] Oluşturulan içeriklerin “artı eksi değerlendirme“ listesi oluşturulacak
+ - [ ] Planlanan içeriğe verilebilecek proje ödevleri eklenecek
+- [ ] Mobile Developer Meetup 25 Bilgilendirme maili atılacak
+- [ ] Atılacak mail için info formu hazırlanacak
+- [ ] Atılacak mail taslağı hazırlanacak
+- [ ] MultiGroup Connect düzenlemeleri yapılacak:
+- [ ] Duyuru Sayfası için kurallar sekmesi oluşturulmalı.
+- [ ] İlgili connect sayfaları için açıklama yazıları hazırlanacak.
+
+
 
 **👤 Talha**<br>
 
@@ -98,31 +121,83 @@
 
 **👤 Zehra**<br>
 
-- [ ]&#x20;
+- [ ] Android bootcamp içeriği için dokümantasyon oluşturulacak.
+- [ ] Herkesin hazırladığı Android içerikleri incelenecek artı ve eksileri yazılacak.
+- [ ] Basit seviyede verilebilecek ödevler araştırılacak.
+- [ ] Haftalık denetimlere devam edilecek.
+- [ ] Mobil için en az 5 şirket bulunacak.(ara task)
+
 
 **👤 Furkan**<br>
 
-- [ ]&#x20;
+- [ ] notion değerlendirilecek
+- [ ] website content planlamaları kesinleştirilecek w/ İrem
+- [ ] website design kesinleştirilecek 
+- [ ] websitedeki eksik tasarımlar düzeltilecek
+- [ ] domain ücretleri araştırılacak
+- [ ] namecheap şimdilik gördüğüm en ucuz
+- [ ] mail hosting araştırılacak
+  - [ ] en mantıklı ve fiyat/performans olan hangisi?
+  - [ ] google workspace ideal görünüyor
+- [ ] haliç gastronomi kulübü varsa onlara partnerlik amaçlı ulaşılacak - toplantı alınacak
+  - [ ] diğer toplulukların/insanların buy me a coffee hesapları incelenecek
+  - [ ] neler yapabiliriz / neleri güzel yapmışlar
+  - [ ] genelde arkaplanda kaliteli bir fotoğraf, komik/garip abonelik aşama isimleri ve açıklama kısmında kişi/ekip fotoları var. 
+  - [ ] extra sattıkları ürünleri ve postları ana sayfalarında listelemiş çoğu kişi
+- [ ] strider dökümanı yazılacak
 
 **👤 Elif**<br>
 
-- [ ]&#x20;
+- [ ] çanakkale eventi için detaylar 
+- [ ] potansiyel konuşmacı araştırması (min5)
+- [ ] ekibe yeni üye alımı 
+  - [ ] mail taslağı oluşturulması ve iletilmesi
+- [ ] ios bootcampı detaylar düşünülecek
+  - [ ] haftalık verilecek ödevler ne olabilir
+  - [ ] ne zaman başlamalıyız? 
+  - [ ] potansiyel konuşmacılar 
+
 
 **👤 İrem**<br>
 
-- [ ]&#x20;
+- [ ] Onboarding sürecinin uçtan uça tasarlanması ( 2 hafta )
+- [ ] Yeni üye alımları için internal bir prosedürümüz var mı?
+- [ ] Yeni üyelerin deneyimini iyileştirmek için nasıl aksiyonlar almalıyız adına kurgu oluşturulması 
+- [ ] Yeni üyenin kabulü için süreç tasarımı - mail template
+- [ ] İlk gün - İlk hafta onboarding programı
+- [ ] Bir buddy sistemi kurgulayabilir miyiz ? düşüneceğim. 
+- [ ] Geri bildirim anketi oluşturulması / Böylece her gelen ekip üyesinden yeni fikirler ile süreci iyileştirmeye gidebiliriz. 
+- [ ] El kitapçığının oluşturulması ( 2 hafta )
+- [ ] Dokumanların ınternal ve external olarak düzenlenmesi / Bu kısmı el kitapçığına yedirdim. 
+- [ ] Web sitesi için hizalanmaya devam edeceğiz. w/ furkan 
+- [ ] 1 Şubat etkinliği için toplantı + toplantı çıktılarının hazırlanması / Onboarding ‘ e ekledim.
+- [ ] Hr Break’in sosyal medya görünürlüğü adına yeni fikirler üzerine çalışacağız. w/ Aysun 
+- [ ] Web Konf. için arka planda fikir oluşturulması - Web etkinliği için frontend, backend mix olacak bir etkinlik planlanabilir. Konuşmacılar - [ ] .Net, Java, Go, React gibi farklı teknolojilerden seçilebilir böylece daha fazla katılımcıya hitap etmiş oluruz. 
+- [ ] Sosyal medya hesaplarının genişletilmesi için ne yapılabilir ? 
+- [ ] Haftalık olarak bir hastag çalışması mı başlatsak ? Örneğin bu hafta x konusu çok gündemde bununla ilgili bir içerik oluşturup insanların - [ ] fikirlerini yazabileceği bir alan yaratsak etkileşim sayımız ve takipçi sayımızda artış gözlemler miyiz ?
+- [ ] Sektörde event, konf ne gibi şeyler görmek isteniyor bununla ilgili anket veya soru - cevap gibi bir şey organize etmeli miyiz ?
+- [ ] Sektörel güncel bilgilerinde paylaşıldığı bir alan oluşturmak bize artı sağlar mı ?  Benim için soru işareti olan kısım şu burada kendi çizgimizden kaymış olur muyuz (Hepsi bukete iletildi.)
+
 
 **👤 Emirhan**<br>
 
-- [ ]&#x20;
+- [ ] Android bootcamp içeriği için dökümantasyon hazırlanacak
+Ödev olarak verilebilecek bitirme projeleri araştırılacak
+
 
 **👤 Özlem**<br>
 
-- [ ]&#x20;
+- [ ] Oluşturulan Android içeriklerinin artı ve eksilerinin belirlenmesi 
+- [ ] Benzer niteliklerde eğitim içeriklerinin bulunması ve incelenmesi
+- [ ] Oluşturulan içerik için olası ödevlerin belirlenmesi 
+
 
 **👤 Buket**<br>
 
-- [ ]&#x20;
+- [ ] Sosyal medya dokümanı incelenecek 
+- [ ] 1 Şubattaki etkinliğin reels planlaması yapılacak
+- [ ] Etkinlik tanıtım gönderisinin atılma zamanı planlanacak
+
 </details>
 
 <details>
